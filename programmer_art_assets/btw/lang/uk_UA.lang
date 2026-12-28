@@ -1,0 +1,119 @@
+# BTW Blocks
+
+tile.stone.deepslate.name=Камінь другого шару
+tile.stone.blackstone.name=Камінь третього шару
+
+tile.stonebrick.deepslate.name=Кругляк другого шару
+tile.stonebrick.blackstone.name=Кругляк третього шару
+
+tile.stoneMoss.deepslate.name=Замшілий кругляк другого шару
+tile.stoneMoss.blackstone.name=Замшілий кругляк третього шару
+
+tile.stonebricksmooth.deepslate.name=Цегла з каменю другого шару
+tile.stonebricksmooth.deepslate.mossy.name=Замшіла цегла з каменю другого шару
+tile.stonebricksmooth.deepslate.cracked.name=Потріскана цегла з каменю другого шару
+tile.stonebricksmooth.deepslate.chiseled.name=Різьблена цегла з каменю другого шару
+
+tile.stonebricksmooth.blackstone.name=Цегла з каменю третього шару
+tile.stonebricksmooth.blackstone.mossy.name=Замшіла цегла з каменю третього шару
+tile.stonebricksmooth.blackstone.cracked.name=Потріскана цегла з каменю третього шару
+tile.stonebricksmooth.blackstone.chiseled.name=Різьблена цегла з каменю третього шару
+
+tile.cobblestoneSlab.deepslate.name=Плита з кругляку другого шару
+tile.cobblestoneSlab.blackstone.name=Плита з кругляку третього шару
+
+tile.stoneBrickSlab.deepslate.name=Плита з цегли з каменю другого шару
+tile.stoneBrickSlab.blackstone.name=Плита з цегли з каменю третього шару
+
+tile.stoneSlab.deepslate.name=Плита з каменю другого шару
+tile.stoneSlab.blackstone.name=Плита з каменю третього шару
+
+tile.fcBlockSmoothstoneStairs.deepslate.name=Сходи з каменю другого шару
+tile.fcBlockSmoothstoneStairs.blackstone.name=Сходи з каменю третього шару
+tile.fcBlockCobblestoneLoose.deepslate.name=Нескріплений кругляк другого шару
+tile.fcBlockCobblestoneLoose.blackstone.name=Нескріплений кругляк третього шару
+tile.fcBlockCobblestoneLooseSlab.deepslate.name=Плита з нескріпленого кругляку другого шару
+tile.fcBlockCobblestoneLooseSlab.blackstone.name=Плита з нескріпленого кругляку третього шару
+tile.fcBlockCobblestoneLooseStairs.deepslate.name=Сходи з нескріпленого кругляку другого шару
+tile.fcBlockCobblestoneLooseStairs.blackstone.name=Сходи з нескріпленого кругляку третього шару
+tile.fcBlockCobblestoneStairs.deepslate.name=Сходи з кругляку другого шару
+tile.fcBlockCobblestoneStairs.blackstone.name=Сходи з кругляку третього шару
+tile.fcBlockStoneBrickLoose.deepslate.name=Нескріплена цегла з каменю другого шару
+tile.fcBlockStoneBrickLoose.blackstone.name=Нескріплена цегла з каменю третього шару
+tile.fcBlockStoneBrickLooseSlab.deepslate.name=Плита з нескріпленої цегли з каменю другого шару
+tile.fcBlockStoneBrickLooseSlab.blackstone.name=Плита з нескріпленої цегли з каменю третього шару
+tile.fcBlockStoneBrickLooseStairs.deepslate.name=Сходи з нескріпленої цегли з каменю другого шару
+tile.fcBlockStoneBrickLooseStairs.blackstone.name=Сходи з нескріпленої цегли з каменю третього шару
+tile.fcBlockStoneBrickStairs.deepslate.name=Сходи з цегли з каменю другого шару
+tile.fcBlockStoneBrickStairs.blackstone.name=Сходи з цегли з каменю третього шару
+
+tile.fcBlockSilverfishStone.deepslate.name=Заражений камінь другого шару
+tile.fcBlockSilverfishCobblestone.deepslate.name=Заражений кругляк другого шару
+tile.fcBlockSilverfishStoneBrick.deepslate.name=Заражена цегла з каменю другого шару
+tile.fcBlockSilverfishStoneBrickMossy.deepslate.name=Заражена замшіла цегла з каменю другого шару
+tile.fcBlockSilverfishStoneCracked.deepslate.name=Заражена потріскана цегла з каменю другого шару
+tile.fcBlockSilverfishStoneChiseled.deepslate.name=Заражена різьблена цегла з каменю другого шару
+
+tile.fcBlockSilverfishStone.blackstone.name=Заражений камінь третього шару
+tile.fcBlockSilverfishCobblestone.blackstone.name=Заражений кругляк третього шару
+tile.fcBlockSilverfishStoneBrick.blackstone.name=Заражена цегла з каменю третього шару
+tile.fcBlockSilverfishStoneBrickMossy.blackstone.name=Заражена замшіла цегла з каменю третього шару
+tile.fcBlockSilverfishStoneCracked.blackstone.name=Заражена потріскана цегла з каменю третього шару
+tile.fcBlockSilverfishStoneChiseled.blackstone.name=Заражена різьблена цегла з каменю третього шару
+
+tile.fcDeepslateBrickSiding.siding.name=Обшивка з цегли з каменю другого шару
+tile.fcDeepslateBrickSiding.corner.name=Кут з цегли з каменю другого шару
+tile.fcDeepslateBrickSiding.bench.name=Лавка з цегли з каменю другого шару
+tile.fcDeepslateBrickSiding.fence.name=Стіна з цегли з каменю другого шару
+tile.fcDeepslateBrickMoulding.moulding.name=Профіль з цегли з каменю другого шару
+tile.fcDeepslateBrickMoulding.column.name=Колона з цегли з каменю другого шару
+tile.fcDeepslateBrickMoulding.pedestal.name=Постамент з цегли з каменю другого шару
+tile.fcDeepslateBrickMoulding.table.name=Стіл з цегли з каменю другого шару
+
+tile.fcBlackstoneBrickSiding.siding.name=Обшивка з цегли з каменю третього шару
+tile.fcBlackstoneBrickSiding.corner.name=Кут з цегли з каменю третього шару
+tile.fcBlackstoneBrickSiding.bench.name=Лавка з цегли з каменю третього шару
+tile.fcBlackstoneBrickSiding.fence.name=Стіна з цегли з каменю третього шару
+tile.fcBlackstoneBrickMoulding.moulding.name=Профіль з цегли з каменю третього шару
+tile.fcBlackstoneBrickMoulding.column.name=Колона з цегли з каменю третього шару
+tile.fcBlackstoneBrickMoulding.pedestal.name=Постамент з цегли з каменю третього шару
+tile.fcBlackstoneBrickMoulding.table.name=Стіл з цегли з каменю третього шару
+
+tile.fcStoneSiding.deepslate.siding.name=Обшивка з каменю другого шару
+tile.fcStoneSiding.deepslate.corner.name=Кут з каменю другого шару
+tile.fcStoneSiding.deepslate.bench.name=Лавка з каменю другого шару
+tile.fcStoneSiding.deepslate.fence.name=Стіна з каменю другого шару
+tile.fcStoneMoulding.deepslate.moulding.name=Профіль з каменю другого шару
+tile.fcStoneMoulding.deepslate.column.name=Колона з каменю другого шару
+tile.fcStoneMoulding.deepslate.pedestal.name=Постамент з каменю другого шару
+tile.fcStoneMoulding.deepslate.table.name=Стіл з каменю другого шару
+
+tile.fcStoneSiding.blackstone.siding.name=Обшивка з каменю третього шару
+tile.fcStoneSiding.blackstone.corner.name=Кут з каменю третього шару
+tile.fcStoneSiding.blackstone.bench.name=Лавка з каменю третього шару
+tile.fcStoneSiding.blackstone.fence.name=Стіна з каменю третього шару
+tile.fcStoneMoulding.blackstone.moulding.name=Профіль з каменю третього шару
+tile.fcStoneMoulding.blackstone.column.name=Колона з каменю третього шару
+tile.fcStoneMoulding.blackstone.pedestal.name=Постамент з каменю третього шару
+tile.fcStoneMoulding.blackstone.table.name=Стіл з каменю третього шару
+
+item.fcItemStone.deepslate.name=Уламок каменю другого шару
+item.fcItemStone.blackstone.name=Уламок каменю третього шару
+item.fcItemBrickStone.deepslate.name=Цеглина з каменю другого шару
+item.fcItemBrickStone.blackstone.name=Цеглина з каменю третього шару
+
+tile.fcBlockSidingQuartz.siding.name=Обшивка з чорного каменю
+tile.fcBlockSidingQuartz.corner.name=Кут з чорного каменю
+tile.fcBlockSidingQuartz.bench.name=Лавка з чорного каменю
+tile.fcBlockSidingQuartz.fence.name=Стіна з чорного каменю
+tile.fcBlockMouldingQuartz.moulding.name=Профіль з чорного каменю
+tile.fcBlockMouldingQuartz.column.name=Колона з чорного каменю
+tile.fcBlockMouldingQuartz.pedestal.name=Постамент з чорного каменю
+tile.fcBlockMouldingQuartz.table.name=Стіл з чорного каменю
+
+tile.stairsQuartz.name=Сходи з чорного каменю
+tile.stoneSlab.quartz.name=Плита з чорного каменю
+tile.quartzBlock.default.name=Блок чорного каменю
+tile.quartzBlock.chiseled.name=Різьблений чорний камінь
+tile.quartzBlock.lines.name=Стовп з чорного каменю
+
