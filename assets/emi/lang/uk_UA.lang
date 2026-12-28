@@ -1,0 +1,1039 @@
+# EMI
+
+key.keyboard.control=Ctrl
+key.keyboard.alt=Alt
+key.keyboard.shift=Shift
+
+key.emi.toggle_visibility=Показати/приховати EMI
+key.emi.focus_search=Перейти до пошуку
+key.emi.clear_search=Очистити пошук
+key.emi.view_recipes=Переглянути рецепти
+key.emi.view_uses=Переглянути застосування
+key.emi.favorite=До обраного
+key.emi.set_default=Задати типовий рецепт
+key.emi.default_stack=Типовий предмет
+key.emi.view_stack_tree=Дерево рецептів предмета
+key.emi.view_tree=Переглянути дерево рецептів
+key.emi.back=Назад
+key.emi.forward=Вперед
+key.emi.craft_one=Створити один
+key.emi.craft_all=Створити все
+key.emi.craft_one_to_inventory=Створити один до інвентарю
+key.emi.craft_all_to_inventory=Створити все до інвентарю
+key.emi.craft_one_to_cursor=Створити один на курсорі
+key.emi.show_craft=Показати створення
+key.emi.cheat_one_to_inventory=Видати один до інвентарю
+key.emi.cheat_stack_to_inventory=Видати стос до інвентарю
+key.emi.cheat_one_to_cursor=Видати один на курсор
+key.emi.cheat_stack_to_cursor=Видати стос на курсор
+key.emi.delete_cursor_stack=Видалити предмети з курсора
+key.emi.hide_stack=Приховати предмет
+key.emi.hide_stack_by_id=Приховати предмети за ID
+
+emi.help_level.verbose=Докладний
+emi.help_level.normal=Звичайний
+emi.help_level.none=Немає
+emi.align.horizontal.left=Ліворуч
+emi.align.horizontal.center=По центру
+emi.align.horizontal.right=Праворуч
+emi.align.vertical.top=Угорі
+emi.align.vertical.center=По центру
+emi.align.vertical.bottom=Унизу
+emi.sidebar.type.none=Немає
+emi.sidebar.type.index=Каталог
+emi.sidebar.type.craftables=Доступні для створення
+emi.sidebar.type.favorites=Обране
+emi.sidebar.type.lookup_history=Історія переглядів
+emi.sidebar.type.craft_history=Історія створення
+emi.sidebar.type.chess=Шахи
+emi.sidebar.theme.transparent=Прозора
+emi.sidebar.theme.vanilla=Стандартна
+emi.sidebar.theme.modern=Сучасна
+emi.header.visible=Видимий
+emi.header.invisible=Невидимий
+emi.sidebar.size.columns=Стовпці
+emi.sidebar.size.rows=Рядки
+emi.sidebar.margins.top=Угорі
+emi.sidebar.margins.right=Праворуч
+emi.sidebar.margins.bottom=Унизу
+emi.sidebar.margins.left=Ліворуч
+emi.sidebar.none=Немає
+emi.sidebar.left=Ліворуч
+emi.sidebar.right=Праворуч
+emi.sidebar.top=Угорі
+emi.sidebar.bottom=Унизу
+emi.effect_location.top=Угорі
+emi.effect_location.left_compressed=Ліворуч (стиснуто)
+emi.effect_location.right_compressed=Праворуч (стиснуто)
+emi.effect_location.left=Ліворуч
+emi.effect_location.right=Праворуч
+emi.effect_location.hidden=Приховано
+emi.recipe_book_action.default=Типово
+emi.recipe_book_action.toggle_craftables=Показати/приховати доступні рецепти
+emi.recipe_book_action.toggle_visibility=Показати/приховати EMI
+
+config.emi.group.general=Загальні
+config.emi.group.general.search=Пошук
+config.emi.group.ui=Інтерфейс
+config.emi.group.ui.mod_id=ID мода
+config.emi.group.ui.recipe_screen=Екран рецептів
+config.emi.group.ui.recipe_buttons=Кнопки рецептів
+config.emi.group.ui.left_sidebar=Ліва панель
+config.emi.group.ui.right_sidebar=Права панель
+config.emi.group.ui.top_sidebar=Верхня панель
+config.emi.group.ui.bottom_sidebar=Нижня панель
+config.emi.group.binds=Клавіші
+config.emi.group.dev=Розробка
+
+config.emi.group.binds.crafts=Створення
+config.emi.group.binds.cheats=Чити
+
+config.emi.general.enabled=Увімкнено
+config.emi.general.cheat_mode=Режим читів
+config.emi.general.help_level=Рівень підказок
+config.emi.general.search_tooltip_by_default=Типово шукати в підказках
+config.emi.general.search_mod_name_by_default=Типово шукати за назвою мода
+config.emi.general.search_tags_by_default=Типово шукати за тегами
+config.emi.general.search_id_by_default=Типово шукати за ID
+config.emi.general.simulate_nei_lag=[retroEMI] Імітувати затримки NEI
+
+config.emi.ui.effect_location=Розташування ефектів
+config.emi.ui.center_search_bar=Центрувати рядок пошуку
+config.emi.ui.show_hover_overlay=Підсвічувати при наведенні
+config.emi.ui.append_mod_id=Додавати ID мода
+config.emi.ui.append_item_mod_id=Додавати ID мода предмета
+config.emi.ui.recipe_book_action=Дія книги рецептів
+config.emi.ui.search_sidebar_focus=Панель під час пошуку
+config.emi.ui.empty_search_sidebar_focus=Панель за порожнього пошуку
+
+config.emi.ui.left_sidebar_pages=Сторінки
+config.emi.ui.left_sidebar_subpanels=Підпанелі
+config.emi.ui.left_sidebar_size=Розмір
+config.emi.ui.left_sidebar_margins=Відступи
+config.emi.ui.left_sidebar_align=Вирівнювання
+config.emi.ui.left_sidebar_header=Заголовок
+config.emi.ui.left_sidebar_theme=Тема
+
+config.emi.ui.right_sidebar_pages=Сторінки
+config.emi.ui.right_sidebar_subpanels=Підпанелі
+config.emi.ui.right_sidebar_size=Розмір
+config.emi.ui.right_sidebar_margins=Відступи
+config.emi.ui.right_sidebar_align=Вирівнювання
+config.emi.ui.right_sidebar_header=Заголовок
+config.emi.ui.right_sidebar_theme=Тема
+
+config.emi.ui.top_sidebar_pages=Сторінки
+config.emi.ui.top_sidebar_subpanels=Підпанелі
+config.emi.ui.top_sidebar_size=Розмір
+config.emi.ui.top_sidebar_margins=Відступи
+config.emi.ui.top_sidebar_align=Вирівнювання
+config.emi.ui.top_sidebar_header=Заголовок
+config.emi.ui.top_sidebar_theme=Тема
+
+config.emi.ui.bottom_sidebar_pages=Сторінки
+config.emi.ui.bottom_sidebar_subpanels=Підпанелі
+config.emi.ui.bottom_sidebar_size=Розмір
+config.emi.ui.bottom_sidebar_margins=Відступи
+config.emi.ui.bottom_sidebar_align=Вирівнювання
+config.emi.ui.bottom_sidebar_header=Заголовок
+config.emi.ui.bottom_sidebar_theme=Тема
+
+config.emi.ui.vertical_margin=Вертикальний відступ
+config.emi.ui.minimum_recipe_screen_width=Мінімальна ширина екрана рецептів
+config.emi.ui.workstation_location=Розташування робочого блока
+config.emi.ui.miscraft_prevention=Захист від помилкового створення
+config.emi.ui.fluid_unit=Одиниця рідини
+config.emi.ui.show_cost_per_batch=Показувати витрати на партію
+config.emi.ui.recipe_default_button=Кнопка типового рецепта
+config.emi.ui.recipe_tree_button=Кнопка дерева рецептів
+config.emi.ui.recipe_fill_button=Кнопка заповнення рецепта
+config.emi.ui.recipe_screenshot_button=Кнопка знімка рецепта
+config.emi.ui.recipe_screenshot_scale=Масштаб знімка рецепта
+config.emi.ui.use_batched_renderer=Пакетне промальовування
+
+config.emi.dev.dev_mode=Режим розробника
+config.emi.dev.edit_mode=Режим редагування
+config.emi.dev.log_untranslated_tags=Записувати неперекладені теги в журнал
+config.emi.dev.log_non_tag_ingredients=Записувати інгредієнти без тегів
+config.emi.dev.show_recipe_ids=Показувати ID рецептів
+config.emi.dev.highlight_defaulted=Підсвічувати типові рецепти
+config.emi.dev.highlight_exclusion_areas=Підсвічувати виключені області
+
+config.emi.presets.sidebars=Бічні панелі
+config.emi.presets.binds=Клавіші
+config.emi.presets.restore=Відновлення
+
+config.emi.presets.btw_default=Типові для BTW
+config.emi.presets.old_default=Старі типові
+
+config.emi.presets.productive=Продуктивний
+config.emi.presets.recipe_book_plus=Розширена книга рецептів
+
+config.emi.presets.author_binds=Клавіші автора
+
+config.emi.presets.backup=Відновити резервну копію
+config.emi.presets.defaults=Відновити типові налаштування
+
+config.emi.presets.empty_search_craftable=Доступні рецепти за порожнього пошуку
+
+emi.unit.liters=Літри
+emi.unit.millibuckets=Мілівідра
+emi.unit.droplets=Краплі
+emi.fluid.amount.liters=%s л
+emi.fluid.amount.millibuckets=%s мВ
+emi.fluid.amount.droplets=%s кр.
+
+emi.disabled=EMI вимкнено! Увімкнути:
+emi.reloading=Перезавантаження EMI...
+emi.reloading.waiting=EMI очікує на дані рецептів від сервера...
+emi.reloading.error=§cКритична помилка перезавантаження EMI. Перевірте журнал
+emi.reloading.worry=§cЗавантаження затримується. Усе гаразд?
+emi.search=Пошук у EMI...
+emi.search_config=Пошук налаштувань...
+emi.delete_stack=§cВидалити утримуваний стос
+emi.inapplicable=Поточний робочий блок не підтримує цей рецепт
+emi.not_enough_ingredients=Недостатньо інгредієнтів
+emi.too_small=Сітка створення замала для інгредієнтів
+emi.favorite_recipe=Натисніть %s, щоб додати рецепт до обраного
+emi.resolve.resolve=Натисніть %s, щоб використати для цього дерева рецептів
+emi.resolve.default=Натисніть %s, щоб зробити типовим для всіх дерев
+emi.page=Сторінка %s з %s
+emi.page.short=%s/%s
+emi.total_cost=Загальні витрати
+emi.cost_per=Витрати на партію:
+emi.leftovers=Залишки
+emi.view_all_recipes=Натисніть, щоб переглянути всі рецепти
+emi.tree_welcome=Вітаємо в %s
+emi.no_tree=Ви ще не вибрали дерево рецептів для перегляду...
+emi.random_tree=Може, переглянути випадкове?
+emi.random_tree_input=Натисніть §6[Ctrl + R]
+emi.edit_mode.hide_one=Натисніть %s, щоб приховати предмет
+emi.edit_mode.hide_all=Натисніть %s, щоб приховати предмети за ID
+tooltip.emi.chance.consume=Імовірність витрати: %s%%
+tooltip.emi.chance.produce=Імовірність отримання: %s%%
+tooltip.emi.accepts=Приймає:
+tooltip.emi.fill_recipe=Заповнити рецепт
+tooltip.emi.fill_recipe_no_server=Неможливо заповнити рецепт без EMI на сервері
+tooltip.emi.set_default=Зробити типовим рецептом
+tooltip.emi.current_defaults=Наразі типовий рецепт для:
+tooltip.emi.unset_default=Скасувати типовий рецепт
+tooltip.emi.set_default_stack=Натисніть %s на результаті, щоб задати типовий рецепт для цього предмета
+tooltip.emi.view_tree=Переглянути дерево рецептів
+tooltip.emi.recipe_screenshot=Зробити знімок рецепта
+tooltip.emi.resolution=Вибір рецепта інгредієнта для дерева
+tooltip.emi.select_resolution=Натисніть на §6результат рецепта§r, щоб призначити для §dцього§r дерева
+tooltip.emi.default_resolution=Натисніть §6кнопку типового рецепта§r, щоб призначити для §aвсіх§r дерев
+tooltip.emi.clear_resolution=Натисніть §6тут§r, щоб §cскасувати§r вибір
+
+tooltip.emi.config=Налаштування %s
+tooltip.emi.recipe_tree=Дерево рецептів
+
+
+tooltip.emi.config.global=Використовувати спільні налаштування EMI для всіх профілів гри замість окремих налаштувань кожного профілю./n§cЩе не реалізовано§r
+
+tooltip.emi.synfav.uncraftable=Не можна створити §cжодної§r партії
+tooltip.emi.synfav.partially_craftable=Можна створити §dкілька§r партій
+tooltip.emi.synfav.fully_craftable=Можна створити §aвсі %s§r партії
+tooltip.emi.synfav.craft_some=Натисніть %s, щоб створити якомога більше
+tooltip.emi.synfav.craft_all=Натисніть %s, щоб створити всі §9%s§r партії
+
+tooltip.emi.recipe_remainder=Додатково дає:
+
+tooltip.emi.bom.batch_size=Розмір партії: %s/nПрокрутіть коліщатко для зміни/nУтримуйте §6[Shift]§r для зміни на 16
+tooltip.emi.bom.batch_size.ideal=Натисніть %s для мінімальних залишків
+tooltip.emi.bom.mode.view=§6Перегляд§r дерева рецептів
+tooltip.emi.bom.mode.craft=§6Створення§r за деревом рецептів/nПрогрес відображатиметься в дереві/n§bАвтоматичне обране§r додано до панелі
+tooltip.emi.bom.help=Дерево рецептів показує процес і базові витрати рецепта/nОбласть перегляду можна переміщати й масштабувати/n/nЛіва кнопка миші на вузлі — вибір рецепта/nУтримуйте §6[Shift]§r для автоматичного вибору за інвентарем/n/nПрава кнопка миші на вузлі — тимчасове згортання/nУтримуйте §6[Shift]§r для скасування рецепта/n/nПочатковий стан дерева визначають типові рецепти/nПоряд із рецептами є кнопка вибору типового рецепта/n/nПеремикач біля загальних витрат допомагає створювати за деревом/nПід час створення відображаються потрібні матеріали/n§bАвтоматичне обране§r додається до панелі обраного,/nпоказує незавершені кроки та допомагає їх виконувати
+
+screen.emi.recipe=Рецепт
+screen.emi.config=Налаштування
+screen.emi.presets=Набори налаштувань
+
+screen.emi.config.reset=Скасувати зміни (%s)
+
+emi.error.recipe.initialize=Помилка ініціалізації
+emi.error.recipe.render=Помилка промальовування
+
+# EMI Chess
+
+emi.chess.piece.white_pawn=Білий пішак
+emi.chess.piece.white_rook=Біла тура
+emi.chess.piece.white_knight=Білий кінь
+emi.chess.piece.white_bishop=Білий слон
+emi.chess.piece.white_queen=Білий ферзь
+emi.chess.piece.white_king=Білий король
+emi.chess.piece.black_pawn=Чорний пішак
+emi.chess.piece.black_rook=Чорна тура
+emi.chess.piece.black_knight=Чорний кінь
+emi.chess.piece.black_bishop=Чорний слон
+emi.chess.piece.black_queen=Чорний ферзь
+emi.chess.piece.black_king=Чорний король
+emi.chess.tooltip.invite=Запросити до шахів гравця, вказаного в рядку пошуку
+emi.chess.tooltip.accept=Прийняти запрошення до шахів від %s
+emi.chess.tooltip.decline=Натисніть ПКМ, щоб відхилити запрошення до шахів від %s
+emi.chess.tooltip.restart=ПКМ — почати заново
+emi.chess.multiplayer.invited=%s запрошує вас зіграти в шахи
+emi.chess.multiplayer.accepted=%s приймає ваше запрошення до шахів
+emi.chess.multiplayer.cancelled=%s скасовує гру в шахи
+emi.chess.multiplayer.unavailable=%s не може грати в шахи
+
+emi.cooking.time=%s с
+emi.fuel_time.items=Горить %s с
+emi.btw.bulk.stoked=Потрібні роздмухані хібачі
+emi.btw.turntable.turns=Потрібно обертів: %d
+emi.btw.turntable.ejected_items=Викидається після завершення створення
+emi.btw.progressive.time=Утримуйте ПКМ
+
+emi.trade.BlacksmithVillagerEntity=Потрібен коваль рівня %d
+emi.trade.PriestVillagerEntity=Потрібен священник рівня %d
+emi.trade.LibrarianVillagerEntity=Потрібен бібліотекар рівня %d
+emi.trade.FarmerVillagerEntity=Потрібен фермер рівня %d
+emi.trade.ButcherVillagerEntity=Потрібен м'ясник рівня %d
+emi.trade.level_up=Підвищує рівень з %d до %d
+emi.trade.enchanted=Має випадкові зачарування
+emi.trade.guaranteed=Ця угода гарантована й не дає досвіду.
+
+emi.world_interaction.btw.crafting_stump=§6Використовуйте на пні. Потрібно кілька ударів!
+emi.world_interaction.btw.brick_sundrying=§6Залиште на сонці на цілий день!
+emi.world_interaction.btw.bark_from_chiseling=§6Перше руйнування
+emi.world_interaction.btw.shaft_from_chiseling=§6Друге й четверте руйнування
+emi.world_interaction.btw.sawdust_from_chiseling=§6Третє й п'яте руйнування
+
+# EMI Commands
+
+commands.emi.usage=Дає змогу переглядати рецепти й дерево рецептів, додавати цілі та вибирати рецепти для дерева. Ще не реалізовано.
+commands.emi.nyi=Ця команда ще не реалізована
+commands.emi.id=Потрібен ID рецепта.
+
+# EMI Categories
+
+emi.category.minecraft.crafting=Створення
+emi.category.minecraft.brewing=Зіллєваріння
+emi.category.minecraft.smelting=Виплавлення в печі
+emi.category.emi.world_interaction=Взаємодія зі світом
+emi.category.emi.fuel=Паливо
+emi.category.emi.info=Довідка
+emi.category.btw.soulforge=Кузня душ
+emi.category.btw.cauldron=Казан без роздмуханого вогню
+emi.category.btw.stoked_cauldron=Казан із роздмуханим вогнем
+emi.category.btw.crucible=Тигель без роздмуханого вогню
+emi.category.btw.stoked_crucible=Тигель із роздмуханим вогнем
+emi.category.btw.hopper=Лійка
+emi.category.btw.kiln=Піч для випалу
+emi.category.btw.millstone=Жорно
+emi.category.btw.loom=Ткацький верстат
+emi.category.btw.piston=Ущільнення поршнем
+emi.category.btw.saw=Розпилювання
+emi.category.btw.turntable=Обертання на поворотному столі
+emi.category.btw.campfire=Багаття
+emi.category.btw.trading=Торгівля
+emi.category.btw.progressive=Поступове створення
+emi.category.btw.hopper_filtering=Фільтрація лійкою
+
+emi.category.emi.tag=Теги
+emi.category.emi.ingredient=Інгредієнти
+emi.category.btw.food=Їжа
+
+alias.emi.workbench=Верстак
+alias.emi.crafting_table=Верстак
+alias.emi.stick=Палиця
+alias.emi.tnt=ТНТ
+alias.emi.cauldron=Казан
+alias.emi.sfs=Сталь душ
+alias.emi.soulforgedSteel=Сталь душ
+
+#------ EMI Tags ------#
+
+tag.btw.empty=Порожньо
+
+# Wool
+tag.btw.wools=Вовна
+tag.btw.wools.colored=Кольорова вовна
+tag.btw.knit_wools=Вовняна тканина
+tag.btw.knit_wools.colored=Кольорова вовняна тканина
+tag.btw.wool_blocks=Вовняні блоки
+tag.btw.wool_blocks.colored=Кольорові вовняні блоки
+tag.btw.wool_slabs=Вовняні плити
+tag.btw.wool_slabs.colored=Кольорові вовняні плити
+tag.btw.carpets=Килими
+tag.btw.carpets.colored=Кольорові килими
+
+# Dyes
+tag.btw.dyes=Барвники
+tag.btw.dyes.black=Чорні барвники
+tag.btw.dyes.red=Червоні барвники
+tag.btw.dyes.green=Зелені барвники
+tag.btw.dyes.brown=Коричневі барвники
+tag.btw.dyes.blue=Сині барвники
+tag.btw.dyes.purple=Фіолетові барвники
+tag.btw.dyes.cyan=Бірюзові барвники
+tag.btw.dyes.light_gray=Світло-сірі барвники
+tag.btw.dyes.gray=Сірі барвники
+tag.btw.dyes.pink=Рожеві барвники
+tag.btw.dyes.lime=Лаймові барвники
+tag.btw.dyes.yellow=Жовті барвники
+tag.btw.dyes.light_blue=Світло-блакитні барвники
+tag.btw.dyes.magenta=Пурпурові барвники
+tag.btw.dyes.orange=Помаранчеві барвники
+tag.btw.dyes.white=Білі барвники
+
+# Ores
+tag.btw.ores.coal=Вугільні руди
+tag.btw.ores.iron=Залізні руди
+tag.btw.ores.lapis=Лазуритові руди
+tag.btw.ores.redstone=Редстоунові руди
+tag.btw.ores.gold=Золоті руди
+tag.btw.ores.diamond=Діамантові руди
+tag.btw.ores.emerald=Смарагдові руди
+tag.btw.ores.quartz=Руди кварцу Незеру
+tag.btw.ores.clay=Поклади глини
+
+tag.btw.stone_ores=Руди в камені
+tag.btw.netherrack_ores=Руди в незерраку
+tag.btw.ores=Руди
+
+tag.btw.ores.raw=Шматки необробленої руди
+tag.btw.piles.ore=Купки руди
+
+tag.btw.coals.normal=Звичайне вугілля
+tag.btw.coals=Вугілля
+tag.btw.ingots.metal=Металеві злитки
+tag.btw.ingots=Злитки
+tag.btw.nuggets=Самородки
+tag.btw.gems=Самоцвіти
+
+tag.btw.storage_blocks.ore=Блоки руди
+tag.btw.storage_blocks.ore.raw=Блоки необробленої руди
+tag.btw.storage_blocks.ore.coals=Блоки вугілля
+
+# Wood
+tag.btw.logs=Колоди
+
+tag.btw.planks=Дошки
+tag.btw.wooden_slabs=Дерев'яні плити
+tag.btw.wooden_sidings=Дерев'яні обшивки
+tag.btw.wooden_mouldings=Дерев'яні профілі
+tag.btw.wooden_corners=Дерев'яні кути
+
+tag.btw.high_efficiency_wood_sidings=Висока ефективність: обшивки
+tag.btw.high_efficiency_wood_mouldings=Висока ефективність: профілі
+tag.btw.high_efficiency_sticks=Висока ефективність: стрижні
+
+tag.btw.ladders=Драбини
+tag.btw.trapdoors=Люки
+
+tag.btw.barks=Кора
+tag.btw.barks.low_tannin=Кора з низьким вмістом танінів
+tag.btw.barks.medium_tannin=Кора із середнім вмістом танінів
+tag.btw.barks.high_tannin=Кора з високим вмістом танінів
+tag.btw.barks.very_high_tannin=Кора з дуже високим вмістом танінів
+
+tag.btw.sawdusts=Тирса
+
+# Stone
+tag.btw.stones=Каміння
+tag.btw.stone_slabs=Кам'яні плити
+tag.btw.stone_stairs=Кам'яні сходи
+tag.btw.stone_sidings=Кам'яні обшивки
+tag.btw.stone_mouldings=Кам'яні профілі
+tag.btw.stone_corners=Кам'яні кути
+tag.btw.stone_benches=Кам'яні лавки
+tag.btw.stone_walls=Кам'яні стіни
+tag.btw.stone_columns=Кам'яні колони
+tag.btw.stone_pedestals=Кам'яні постаменти
+tag.btw.stone_tables=Кам'яні столи
+
+tag.btw.cobblestones=Кругляки
+tag.btw.cobblestone_slabs=Плити з кругляку
+tag.btw.cobblestone_stairs=Сходи з кругляку
+tag.btw.cobblestone_walls=Стіни з кругляку
+
+tag.btw.mossy_cobblestones=Замшілі кругляки
+tag.btw.mossy_cobblestone_walls=Стіни із замшілого кругляку
+
+tag.btw.loose_cobblestones=Нескріплені кругляки
+tag.btw.loose_cobblestone_slabs=Плити з нескріпленого кругляку
+tag.btw.loose_cobblestone_stairs=Сходи з нескріпленого кругляку
+
+tag.btw.stone_brick_blocks=Блоки кам'яної цегли
+tag.btw.stone_brick_slabs=Плити з кам'яної цегли
+tag.btw.stone_brick_stairs=Сходи з кам'яної цегли
+
+tag.btw.loose_stone_bricks=Нескріплена кам'яна цегла
+tag.btw.loose_stone_brick_slabs=Плити з нескріпленої кам'яної цегли
+tag.btw.loose_stone_brick_stairs=Сходи з нескріпленої кам'яної цегли
+
+tag.btw.loose_bricks=Нескріплена цегла
+tag.btw.brick_blocks=Цегляні блоки
+
+tag.btw.loose_nether_bricks=Нескріплена пекельна цегла
+tag.btw.nether_brick_blocks=Блоки пекельної цегли
+
+tag.btw.mortar=Розчин
+tag.btw.blocks_with_mortar=Скріплені розчином блоки
+tag.btw.mortarable_blocks=Блоки, які можна скріпити
+
+tag.btw.loose_rocks=Уламки каменю
+
+tag.btw.bricks=Цегла
+tag.btw.bricks.clay=Глиняна цегла
+tag.btw.bricks.nether=Пекельна цегла
+tag.btw.bricks.stone=Кам'яна цегла
+
+tag.btw.sandstone_blocks=Блоки пісковику
+tag.btw.quartz_blocks=Кварцові блоки
+
+tag.btw.terracotta=Теракота
+tag.btw.terracotta.colored=Пофарбована теракота
+
+# Soils
+tag.btw.dirts=Земля
+tag.btw.dirt_slabs=Земляні плити
+
+tag.btw.grass_blocks=Трав'яні блоки
+tag.btw.grass_slabs=Трав'яні плити
+
+tag.btw.mycelium_blocks=Блоки міцелію
+tag.btw.mycelium_slabs=Плити з міцелію
+
+tag.btw.sands=Пісок
+tag.btw.sand_slabs=Піщані плити
+
+tag.btw.gravels=Гравій
+tag.btw.gravel_slabs=Плити з гравію
+
+tag.btw.piles.dirt=Жмені землі
+tag.btw.piles.sand=Жмені піску
+tag.btw.piles.gravel=Жмені гравію
+tag.btw.piles.soul_sand=Жмені піску душ
+tag.btw.piles.soil=Жмені ґрунту
+
+tag.btw.blights=Зараза
+
+# Organics
+tag.btw.leaves=Листя
+
+tag.btw.saplings.small=Малі саджанці
+tag.btw.saplings.mature=Зрілі саджанці
+tag.btw.saplings=Саджанці
+
+tag.btw.seeds=Насіння
+tag.btw.flowers=Квіти
+tag.btw.grasses=Трави
+tag.btw.crops=Сільськогосподарські культури
+
+# Materials
+tag.btw.strings=Нитки
+tag.btw.strings.fine=Тонкі нитки
+
+tag.btw.leathers=Шкіра
+tag.btw.leathers.whole=Ціла шкіра
+tag.btw.leathers.cut=Розкроєна шкіра
+tag.btw.leathers.raw=Сира шкіра
+tag.btw.leathers.scoured=Очищена шкіра
+tag.btw.leathers.tanned=Дублена шкіра
+
+tag.btw.books=Книги
+
+tag.btw.soul_items=Предмети, що містять душі
+
+tag.btw.piles=Купки
+
+tag.btw.powders=Порошки
+
+tag.btw.storage_blocks=Блоки для зберігання матеріалів
+
+# Food
+tag.btw.meats=М'ясо
+tag.btw.meats.raw=Сире м'ясо
+tag.btw.meats.cooked=Приготоване м'ясо
+tag.btw.meats.hearty=Поживне м'ясо
+
+tag.btw.eggs=Яйця
+tag.btw.eggs.raw=Сирі яйця
+tag.btw.eggs.cooked=Приготовані яйця
+tag.btw.eggs.whole=Цілі яйця
+
+tag.btw.carrots=Морква
+tag.btw.potatoes=Картопля
+tag.btw.potatoes.cooked=Приготована картопля
+
+tag.btw.vegetables=Овочі
+tag.btw.vegetables.raw=Сирі овочі
+tag.btw.vegetables.cooked=Приготовані овочі
+
+tag.btw.mushrooms=Гриби
+
+tag.btw.fruits=Фрукти
+
+tag.btw.breads=Хліб
+
+tag.btw.desserts=Десерти
+
+tag.btw.meals=Страви
+tag.btw.meals.raw=Сирі страви
+tag.btw.meals.small=Легкі страви
+tag.btw.meals.normal=Ситні страви
+tag.btw.meals.hearty=Поживні страви
+
+tag.btw.questionable_foods=Сумнівна їжа
+
+tag.btw.drinkable_bucket=Відра з напоями
+
+tag.btw.foods=Їжа
+
+# Animal Feed
+tag.btw.wolf_foods=Їжа для вовків
+tag.btw.wolf_foods.low_quality=Низькоякісна їжа для вовків
+tag.btw.wolf_foods.high_quality=Високоякісна їжа для вовків
+tag.btw.wolf_breeding_foods=Їжа для розведення вовків
+tag.btw.wolf_angering_foods=Їжа, що злить вовків
+tag.btw.wolf_transforming_foods=Каталізатори перетворення на звіра
+
+tag.btw.chicken_foods=Їжа для курей
+tag.btw.chicken_breeding_foods=Їжа для розведення курей
+
+tag.btw.pig_foods=Їжа для свиней
+tag.btw.pig_foods.low_quality=Низькоякісна їжа для свиней
+tag.btw.pig_foods.high_quality=Високоякісна їжа для свиней
+tag.btw.pig_breeding_foods=Їжа для розведення свиней
+
+tag.btw.herbivore_foods=Їжа для травоїдних
+tag.btw.herbivore_foods.low_quality=Низькоякісна їжа для травоїдних
+tag.btw.herbivore_foods.high_quality=Високоякісна їжа для травоїдних
+
+tag.btw.sheep_breeding_foods=Їжа для розведення овець
+tag.btw.cow_breeding_foods=Їжа для розведення корів
+tag.btw.horse_breeding_foods=Їжа для розведення коней
+
+# Tools
+tag.btw.tools=Знаряддя
+
+tag.btw.tools.axes=Сокири
+tag.btw.tools.axes.low_quality=Низькоякісні сокири
+tag.btw.tools.axes.high_quality=Високоякісні сокири
+
+tag.btw.tools.chisels=Зубила
+
+tag.btw.tools.firestarters=Засоби розпалювання
+tag.btw.tools.firestarters.low_quality=Низькоякісні засоби розпалювання
+tag.btw.tools.firestarters.high_quality=Високоякісні засоби розпалювання
+
+tag.btw.tools.fishing_rods=Вудки
+tag.btw.tools.edible_fishing_rods=Їстівні вудки
+
+tag.btw.tools.hoes=Мотики
+tag.btw.tools.hoes.low_quality=Низькоякісні мотики
+tag.btw.tools.hoes.high_quality=Високоякісні мотики
+
+tag.btw.tools.pickaxes=Кайла
+tag.btw.tools.pickaxes.low_quality=Низькоякісні кайла
+tag.btw.tools.pickaxes.high_quality=Високоякісні кайла
+
+tag.btw.tools.shears=Ножиці
+
+tag.btw.tools.shovels=Лопати
+tag.btw.tools.shovels.low_quality=Низькоякісні лопати
+tag.btw.tools.shovels.high_quality=Високоякісні лопати
+
+tag.btw.tools.weapons=Зброя
+tag.btw.tools.weapons.bows=Луки
+tag.btw.tools.weapons.melee=Зброя ближнього бою
+tag.btw.tools.weapons.melee.clubs=Дубини
+tag.btw.tools.weapons.melee.swords=Мечі
+
+tag.btw.tools.sfs_tools=Знаряддя зі сталі душ
+
+tag.btw.arrows=Стріли
+tag.btw.arrows.low_quality=Низькоякісні стріли
+tag.btw.arrows.high_quality=Високоякісні стріли
+
+tag.btw.tool_handles=Руків'я знарядь
+tag.btw.tool_handles.low_quality=Низькоякісні руків'я
+tag.btw.tool_handles.high_quality=Високоякісні руків'я
+
+tag.btw.fishing_hooks=Рибальські гачки
+tag.btw.fishing_bait=Рибальська принада
+
+# Armor
+tag.btw.armor=Броня
+
+tag.btw.armor.light=Легка броня
+tag.btw.armor.heavy=Важка броня
+tag.btw.armor.hybrid=Комбінована броня
+tag.btw.armor.ultra_heavy=Надважка броня
+
+tag.btw.armor.wool=Вовняна броня
+tag.btw.armor.padded=М'яка броня
+tag.btw.armor.leather=Шкіряна броня
+tag.btw.armor.tanned_leather=Броня з дубленої шкіри
+tag.btw.armor.gimp=Шкіряний костюм
+tag.btw.armor.chain=Кольчужна броня
+tag.btw.armor.iron=Залізна броня
+tag.btw.armor.gold=Золота броня
+tag.btw.armor.diamond=Діамантова броня
+tag.btw.armor.steel=Пластинчаста броня
+
+tag.btw.armor.boots=Черевики
+tag.btw.armor.leggings=Наголінники
+tag.btw.armor.chestplates=Нагрудники
+tag.btw.armor.helmets=Шоломи
+
+tag.btw.armor_plates=Бронепластини
+
+# Misc Equipment
+tag.btw.arcane_scrolls=Чарівні сувої
+tag.btw.potions=Зілля
+
+# Decorative
+tag.btw.candles=Свічки
+tag.btw.metal_bars=Металеві ґрати
+
+tag.btw.vases=Вази
+tag.btw.vases.colored=Кольорові вази
+
+# Functional Blocks
+tag.btw.bark_boxes=Коробки з кори
+
+tag.btw.torches=Смолоскипи
+tag.btw.torches.finite=Смолоскипи з обмеженим горінням
+tag.btw.torches.infinite=Вічні смолоскипи
+tag.btw.torches.unlit=Незапалені смолоскипи
+tag.btw.torches.lit=Запалені смолоскипи
+tag.btw.torches.coal=Вугільні смолоскипи
+
+tag.btw.chopping_blocks=Плахи
+
+tag.btw.unfired_pottery=Невипалена кераміка
+tag.btw.planters=Горщики
+
+tag.btw.buttons=Кнопки
+tag.btw.buttons.wooden=Дерев'яні кнопки
+tag.btw.buttons.stone=Кам'яні кнопки
+
+tag.btw.pressure_plates=Натискні плити
+tag.btw.pressure_plates.wooden=Дерев'яні натискні плити
+tag.btw.pressure_plates.stone=Кам'яні натискні плити
+tag.btw.pressure_plates.metal=Металеві натискні плити
+
+tag.btw.rails=Рейки
+tag.btw.rails.detector=Рейки з датчиками
+tag.btw.rails.detector.wooden=Дерев'яні рейки з датчиками
+tag.btw.rails.detector.stone=Кам'яні рейки з датчиками
+tag.btw.rails.detector.metal=Металеві рейки з датчиками
+
+# Mechanical Power
+tag.btw.requires_mechanical_power=Приймає механічну енергію
+tag.btw.transmits_mechanical_power=Передає механічну енергію
+tag.btw.generates_mechanical_power=Генерує механічну енергію
+
+# Misc
+tag.btw.soulforged_items=Предмети зі сталі душ
+
+# Hopper Filtering
+emi.btw.hopper_filter.filtered_items=Відфільтровані предмети
+emi.btw.hopper_filter.tooltip=Фільтр лійки
+
+tag.btw.hopper_filters=Фільтри лійки
+tag.btw.hopper_filters.soul=Фільтри душ
+tag.btw.hopper_filters.powdery=Фільтри порошків
+tag.btw.hopper_filters.thin=Фільтри тонких предметів
+tag.btw.hopper_filters.small=Фільтри малих предметів
+tag.btw.hopper_filters.narrow=Фільтри вузьких предметів
+tag.btw.hopper_filters.stackable=Фільтри предметів, що складаються в стоси
+tag.btw.hopper_filters.items=Фільтри предметів
+
+tag.btw.filtered_as_powder=Фільтрується як порошок
+tag.btw.filtered_as_thin=Фільтрується як тонкий предмет
+tag.btw.filtered_as_small=Фільтрується як малий предмет
+tag.btw.filtered_as_narrow=Фільтрується як вузький предмет
+tag.btw.filtered_as_stackable=Фільтрується як предмет, що складається в стоси
+tag.btw.filtered_as_items=Фільтрується як предмет
+tag.btw.filtered_as_blocks=Фільтрується як блок
+
+# Bellows Sorting
+tag.btw.long_blow_distance=Велика дальність здування міхами
+tag.btw.medium_blow_distance=Середня дальність здування міхами
+tag.btw.short_blow_distance=Мала дальність здування міхами
+
+# Buoyancy
+tag.btw.buoyant=Плавучі
+tag.btw.neutral_buoyancy=Нейтральна плавучість
+
+# Wildcards
+tag.wildcard.Arcane Scroll.22479=Чарівні сувої
+tag.wildcard.Black Stone Siding.178=Деталі з чорного каменю
+tag.wildcard.candle.black.22602=Свічки
+tag.wildcard.Blight.180=Зараза
+tag.wildcard.Brick Siding.186=Цегляні деталі
+tag.wildcard.Carpet.171=Килими
+tag.wildcard.Chewed Log.1010=Обгризені колоди
+tag.wildcard.Coal.263=Вугілля
+tag.wildcard.Cobblestone Slab.1123=Плити з кругляку
+tag.wildcard.Cobblestone Wall.139=Стіни з кругляку
+tag.wildcard.Cobblestone.4=Кругляки
+tag.wildcard.Companion Cube.237=Куб-компаньйон
+tag.wildcard.Dirt Slab.206=Земляна плита
+tag.wildcard.Golden Apple.322=Золоті яблука
+tag.wildcard.Gravel Slab.175=Плита з гравію
+tag.wildcard.Ink Sac.351=Барвники
+tag.wildcard.Loose Cobblestone Slab.1022=Плити з нескріпленого кругляку
+tag.wildcard.Loose Cobblestone.1021=Нескріплений кругляк
+tag.wildcard.Loose Stone Brick Slab.1071=Плити з нескріпленої кам'яної цегли
+tag.wildcard.Loose Stone Brick.1070=Нескріплена кам'яна цегла
+tag.wildcard.Loose Stone.22566=Уламок каменю
+tag.wildcard.Moss Stone.48=Замшілий камінь
+tag.wildcard.Nether Brick Siding.188=Деталі з пекельної цегли
+tag.wildcard.Oak Bark.22547=Кора дерев
+tag.wildcard.Oak Leaves.18=Листя
+tag.wildcard.Birch Sapling.1160=Березові саджанці
+tag.wildcard.Jungle Sapling.1161=Тропічні саджанці
+tag.wildcard.Oak Sapling.1158=Дубові саджанці
+tag.wildcard.Old Oak Sapling.6=Старі дубові саджанці
+tag.wildcard.Spruce Sapling.1159=Ялинові саджанці
+tag.wildcard.Oak Wood Bench.200=Дерев'яний декор
+tag.wildcard.Oak Wood Bench.199=Дерев'яний декор
+tag.wildcard.Oak Wood Corner.198=Дерев'яні кути
+tag.wildcard.Oak Wood Moulding.197=Дерев'яні профілі
+tag.wildcard.Oak Wood Siding.196=Дерев'яні обшивки
+tag.wildcard.Oak Wood Planks.5=Дошки
+tag.wildcard.Oak Wood Slab.126=Дерев'яні плити
+tag.wildcard.Oak Wood.17=Деревина
+tag.wildcard.Obsidian.49=Обсидіан
+tag.wildcard.Old Black item.fcItemCandle.22480=Старі свічки
+tag.wildcard.Old Block of Wicker.215=Стиснуті блоки
+tag.wildcard.Planter.254=Горщики
+tag.wildcard.Sandstone Siding.182=Деталі з пісковику
+tag.wildcard.Sandstone.24=Пісковики
+tag.wildcard.Shrub.31=Кущі
+tag.wildcard.Skeleton Skull.397=Черепи
+tag.wildcard.Smooth Stone.1=Гладке каміння
+tag.wildcard.Spawn.383=Яйця призову
+tag.wildcard.Stone Brick Siding.1139=Деталі з кам'яної цегли 1
+tag.wildcard.Stone Brick Siding.1143=Деталі з кам'яної цегли 2
+tag.wildcard.Stone Brick Siding.202=Деталі з кам'яної цегли 3
+tag.wildcard.Stone Brick.22588=Кам'яна цегла 1
+tag.wildcard.Stone Bricks Slab.1125=Плити з кам'яної цегли
+tag.wildcard.Stone Bricks.98=Кам'яна цегла 2
+tag.wildcard.Stone Monster Egg.97=Заражений камінь
+tag.wildcard.Stone Siding.1141=Кам'яні деталі 1
+tag.wildcard.Stone Siding.1145=Кам'яні деталі 2
+tag.wildcard.Stone Siding.185=Кам'яні деталі 3
+tag.wildcard.Stone Slab.1127=Кам'яні плити 1
+tag.wildcard.Stone Slab.44=Кам'яні плити 2
+tag.wildcard.Unfired Crucible.252=Невипалена кераміка
+tag.wildcard.Vine Trap.213=Пастка з ліан
+tag.wildcard.Water Bottle.373=Зілля
+tag.wildcard.White Stained Clay.159=Пофарбована глина
+tag.wildcard.White Stone Siding.191=Кам'яні обшивки
+tag.wildcard.Wool Slab.220=Вовняні плити
+tag.wildcard.Wool.35=Вовняні блоки
+tag.wildcard.tile.fcBlockLogDamagedBirch.name.3207=Обгризена береза
+tag.wildcard.tile.fcBlockLogDamagedJungle.name.3208=Обгризана тропічна деревина
+tag.wildcard.tile.fcBlockLogDamagedSpruce.name.3206=Обгризена ялина
+tag.wildcard.tile.fcBlockWoodOakSiding.siding.name.184=Дерев'яні обшивки 1 (без перекладу)
+tag.wildcard.tile.fcStoneBrickSiding.blackstone.siding.name.1143=Обшивки з чорного каменю (без перекладу)
+tag.wildcard.tile.fcWoodBloodSiding.siding.name.1007=Дерев'яні обшивки 2 (без перекладу)
+tag.wildcard.tile.fcStoneBrickSiding.deepslate.siding.name.1139=Обшивки з глибокосланцю (без перекладу)
+tag.wildcard.tile.null.default.name.155=Блоки кварцу Незеру
+tag.wildcard.Black Candle.22602=Свічки
+tag.wildcard.Black Wool.2551=Клубки вовни
+tag.wildcard.Black Wool Knit.22579=Вовняна тканина
+tag.wildcard.Blackstone Siding.1145=Обшивки з чорного каменю
+tag.wildcard.Deepslate Siding.1141=Обшивки з глибокосланцю
+tag.wildcard.Loose Stone Bricks.1070=Нескріплена кам'яна цегла
+tag.wildcard.Mossy Cobblestone.48=Замшілі кругляки
+tag.wildcard.Stone Brick Slab.1125=Плити з кам'яної цегли
+tag.wildcard.Stone.1=Каміння
+tag.wildcard.Loose Rock.22566=Уламки каменю
+tag.wildcard.Gold Ore.14=Золоті руди
+tag.wildcard.Iron Ore.15=Залізні руди
+tag.wildcard.Coal Ore.16=Вугільні руди
+tag.wildcard.Lapis Lazuli Ore.21=Лазуритові руди
+tag.wildcard.Diamond Ore.56=Діамантові руди
+tag.wildcard.Redstone Ore.73=Редстоунові руди
+tag.wildcard.Redstone Ore.74=Редстоунові руди
+tag.wildcard.Emerald Ore.129=Смарагдові руди
+tag.wildcard.Quartz Block.155=Кварцові блоки
+tag.wildcard.Quartz Siding.178=Кварцові обшивки
+tag.wildcard.Quartz Moulding.179=Кварцові профілі
+tag.wildcard.Sandstone Moulding.183=Профілі з пісковику
+tag.wildcard.Brick Moulding.187=Цегляні профілі
+tag.wildcard.Nether Brick Moulding.189=Профілі з пекельної цегли
+tag.wildcard.White Stone Moulding.192=Профілі з білого каменю
+tag.wildcard.Oak Wood Column.199=Дерев'яний декор
+tag.wildcard.tile.fcWoodJungleMoulding.moulding.name.201=Не використовується
+tag.wildcard.Stone Brick Moulding.203=Профілі з кам'яної цегли
+tag.wildcard.Stone Moulding.214=Кам'яні профілі
+tag.wildcard.Old Moulding.231=Не використовується
+tag.wildcard.Vase.255=Вази
+tag.wildcard.tile.fcWoodBloodMoulding.moulding.name.1008=Не використовується
+tag.wildcard.Deepslate Brick Siding.1139=Обшивки з глибокосланцевої цегли
+tag.wildcard.Deepslate Brick Moulding.1140=Профілі з глибокосланцевої цегли
+tag.wildcard.Deepslate Moulding.1142=Профілі з глибокосланцю
+tag.wildcard.Blackstone Brick Siding.1143=Обшивки з чорнокам'яної цегли
+tag.wildcard.Blackstone Brick Moulding.1144=Профілі з чорнокам'яної цегли
+tag.wildcard.Blackstone Moulding.1146=Профілі з чорного каменю
+
+# EMI recipe info
+
+emi.info.piston_crushing_input=Предмети у світі, оточені суцільними гранями
+emi.info.piston_crushing_output=Результат — установлений блок
+
+emi.info.hopper_urn=Поставте під лійкою
+emi.info.input=Вхід
+emi.info.filter_item=Предмет-фільтр
+emi.info.output=Вихід
+emi.info.filter_output=Результат фільтрації
+
+emi.info.kiln.cycle=Перемикати конфігурації
+
+emi.info.stoked=Потрібні роздмухані хібачі
+emi.info.mechanical=Потрібен механічний привод
+emi.info.fist=Кулак
+
+emi.info.fuel_campfire=Можна спалити в багатті! (Час горіння x2)
+emi.info.fuel_oven=Можна спалити в печі!
+
+emi.info.no_campfire=Не можна спалити в багатті!
+emi.info.no_oven=Не можна спалити в печі!
+
+# EMI Item Info
+
+btw.stone.info=Камінь можна отримати, поклавши нескріплений кругляк або нескріплену кам'яну цеглу, пропустивши лаву над блоком, а потім воду, щоб він затвердів.
+btw.deepslate.info=Глибокосланець можна отримати, поклавши нескріплений кругляк з глибокосланцю або нескріплену глибокосланцеву цеглу відповідного шару, пропустивши лаву над блоком, а потім воду, щоб він затвердів.
+btw.blackstone.info=Чорний камінь можна отримати, поклавши нескріплений чорнокам'яний кругляк або нескріплену чорнокам'яну цеглу відповідного шару, пропустивши лаву над блоком, а потім воду, щоб він затвердів.
+btw.white_stone.info=Білий камінь можна отримати, поклавши нескріплений білий кругляк або нескріплену цеглу з білого каменю відповідного шару, пропустивши лаву над блоком, а потім воду, щоб він затвердів.
+
+
+btw.mossy_cobblestone.info=Генератори істот із часом перетворюють кругляк і нескріплений кругляк на замшілий кругляк у межах області 9x9x9 блоків навколо генератора.
+btw.mossy_cobbled_deepslate.info=Генератори істот із часом перетворюють кругляк з глибокосланцю та його нескріплений різновид на замшілий кругляк з глибокосланцю в межах області 9x9x9 блоків навколо генератора.
+btw.mossy_cobbled_blackstone.info=Генератори істот із часом перетворюють чорнокам'яний кругляк і його нескріплений різновид на замшілий чорнокам'яний кругляк у межах області 9x9x9 блоків навколо генератора.
+btw.mossy_white_cobble.info=Генератори істот із часом перетворюють білий кругляк і його нескріплений різновид на замшілий білий кругляк у межах області 9x9x9 блоків навколо генератора.
+
+btw.mossy_stone_brick.info=Якщо під кам'яною цеглою є вільний блок повітря, вода, що тече над нею, поступово просочиться крізь цеглу й перетворить її на замшілу кам'яну цеглу.
+btw.mossy_deepslate_brick.info=Якщо під глибокосланцевою цеглою є вільний блок повітря, вода, що тече над нею, поступово просочиться крізь цеглу й перетворить її на замшілу цеглу з глибокосланцю.
+btw.mossy_blackstone_brick.info=Якщо під чорнокам'яною цеглою є вільний блок повітря, вода, що тече над нею, поступово просочиться крізь цеглу й перетворить її на замшілу чорнокам'яну цеглу.
+btw.mossy_white_stone_brick.info=Якщо під цеглою з білого каменю є вільний блок повітря, вода, що тече над нею, поступово просочиться крізь цеглу й перетворить її на замшілу цеглу з білого каменю.
+
+btw.cracked_stone_brick.info=Якщо під кам'яною цеглою є вільний блок повітря, лава, що тече над нею, поступово просочиться крізь цеглу й перетворить її на потріскану кам'яну цеглу.
+btw.cracked_deepslate_brick.info=Якщо під глибокосланцевою цеглою є вільний блок повітря, лава, що тече над нею, поступово просочиться крізь цеглу й перетворить її на потріскану цеглу з глибокосланцю.
+btw.cracked_blackstone_brick.info=Якщо під чорнокам'яною цеглою є вільний блок повітря, лава, що тече над нею, поступово просочиться крізь цеглу й перетворить її на потріскану чорнокам'яну цеглу.
+btw.cracked_white_stone_brick.info=Якщо під цеглою з білого каменю є вільний блок повітря, лава, що тече над нею, поступово просочиться крізь цеглу й перетворить її на потріскану цеглу з білого каменю.
+
+btw.pointy_stick.info=Загострену палицю можна використовувати як примітивне зубило. Обробляйте нею кам'яні блоки, щоб отримувати уламки каменю.
+btw.sharp_stone.info=Гострий камінь можна використовувати як примітивне зубило. Обробляйте ним кам'яні блоки, щоб отримувати уламки каменю, а колоди — щоб швидше добувати стрижні й тирсу.
+btw.chisel.info=Зубилом можна обробити пень, перетворивши його на пень-верстак із сіткою створення 3x3. Зубилом також можна добувати кам'яну цеглу з каменю, а ще — редстоун і діаманти.
+btw.hoe.info=Мотикою можна перетворити трав'яний блок на пухку землю, з імовірністю 10% отримавши насіння конопель. Обробіть пухку землю мотикою, щоб отримати ріллю. Залізна мотика або краща автоматично зволожує створену ріллю, якщо поряд є вода чи вже зволожена рілля. Діамантова мотика або краща не витрачає ситість під час перетворення пухкої землі на ріллю.
+btw.axe.info=Для перетворення деревини на дошки потрібна залізна сокира або краща. Залізна сокира або краща може миттєво руйнувати рослинність, яка й так руйнується миттєво, наприклад високу траву чи культури, без зношення та витрат ситості. Діамантова сокира або краща руйнує листя без зношення.
+btw.pickaxe.info=Кам'яне кайло може руйнувати звичайні кам'яні блоки та їхні руди за два удари. Залізне кайло може руйнувати блоки шару глибокосланцю та його руди. Діамантове кайло може руйнувати блоки шару чорного каменю та його руди.
+btw.battleaxe.info=Бойова сокира поєднує меч і сокиру; на неї можна накладати зачарування обох груп знарядь.
+btw.mattock.info=Кирколопата поєднує кайло й лопату.
+
+btw.anvil.info=Ковадло можна використовувати як верстак, який дозволено розміщувати будь-де. Зважайте, що ковадло не можна забрати назад: після руйнування випадають уламки металу, які можна лише переплавити в тиглі, щоб повернути залізо.
+btw.bonemeal.info=Застосовуйте кісткове борошно до ріллі або горщиків, щоб прискорити ріст культур на цьому блоці. Борошно витрачається, коли рослина завершує ріст.
+btw.campfire.info=Натисніть ПКМ на багатті із загостреною палицею, щоб додати її як рожен, а потім покладіть їжу. Приготування на багатті триває кілька хвилин. Підтримуйте середнє полум'я: слабке призупиняє приготування, сильне спалює їжу. Багаття можна знову розпалити, поки воно тліє, але не після повного згасання. Багаття, розпалене на блоці, що горить нескінченно (наприклад, незерраку), утворить звичайний блок вогню, а розпалене в обсидіановій рамі порталу — портал до Незеру.
+btw.cobweb.info=Павуки стріляють павутиною в цілі, щоб сповільнити їх. Павутину можна зібрати гострим каменем, отримавши нитку, або ножицями, щоб зібрати цілу павутину й згодом отримати з неї більше ниток.
+btw.fishing_rod.info=Для риболовлі потрібні принада, достатній простір і відповідний час доби. Натисніть ПКМ, тримаючи вудку, коли на панелі швидкого доступу є принада (наприклад, гнила плоть, устриці кріпера, павучі очі або крила кажана), щоб насадити її. Місце риболовлі має бути відкритим до неба й завглибшки щонайменше 3 блоки. Якщо місце придатне, навколо поплавця з'являться бульбашки. Найуспішніша риболовля за повного місяця або на світанку й у сутінках під час дощу.
+btw.netherrack.info=Незеррак може горіти нескінченно, але для його підпалювання потрібні багаття або вогняний заряд. У Верхньому світі він падає під дією тяжіння, проте якщо його підпалити, він продовжить горіти навіть під час падіння.
+btw.oven.info=У печі можна значно ефективніше готувати їжу, ніж на багатті, а також виплавляти руди. У верхній частині вміщується один предмет, у нижній — паливо. Натисніть ПКМ із паливом, щоб додати його; індикатор покаже поточну кількість палива. Піч можна розпалити засобом розпалювання, наприклад вогневим плугом, або запаленим смолоскипом.
+btw.string.info=Павуки стріляють павутиною в цілі, щоб сповільнити їх. Павутину можна зібрати гострим каменем, отримавши нитку, або ножицями, щоб зібрати цілу павутину й згодом отримати з неї більше ниток. Павуки також залишають нитку, але лише якщо ще не вистрілили павутиною.
+btw.torch.info=Смолоскипи з вугілля після запалювання горять лише одну добу (20 хвилин). Вони гаснуть у воді або під дощем, навіть в інвентарі гравця. Після згасання їх не можна запалити знову. Запаленим смолоскипом можна також підпалювати інші предмети, наприклад печі або інші смолоскипи.
+btw.fire_plough.info=Вогневим плугом можна розпалювати смолоскипи, багаття й печі, утримуючи ПКМ. Через певний час плуг нагріється достатньо, щоб запалити вогонь. Якщо відпустити ПКМ, прогрес буде скинуто. Вогневий плуг не може розпалювати відкритий вогонь і потребує придатного цільового блока. Кращі засоби розпалювання — лучкове свердло, кресало та вогняний заряд.
+btw.bow_drill.info=Лучкове свердло розпалює смолоскипи, багаття й печі значно швидше за вогневий плуг, якщо утримувати ПКМ. Через певний час свердло нагріється достатньо, щоб запалити вогонь. Якщо відпустити ПКМ, прогрес буде скинуто. Воно не може розпалювати відкритий вогонь і потребує придатного цільового блока. Кращі засоби розпалювання — кресало та вогняний заряд.
+btw.flint_and_steel.info=Кресалом можна розпалювати смолоскипи, багаття й печі, але, на відміну від вогневого плуга та лучкового свердла, не потрібно утримувати ПКМ. Кожне використання має шанс успішно запалити вогонь. Кресало не може розпалювати відкритий вогонь і потребує придатного цільового блока. Для відкритого вогню використовуйте вогняні заряди.
+btw.fire_charge.info=Вогняні заряди — витратні предмети, які можуть підпалювати будь-які займисті блоки та створювати відкритий вогонь, на відміну від інших засобів розпалювання.
+
+btw.mortar.info=Глиною, кульками слизу та пекельним шламом можна скріплювати блоки, зокрема нескріплений кругляк або нескріплену цеглу, щоб вони не падали під дією тяжіння. Роздавачі також можуть автоматично наносити розчин.
+btw.mortar_blocks.info=Нескріплені блоки можна скріпити глиною, кульками слизу або пекельним шламом, натиснувши ПКМ на блоці з відповідним предметом у руці. Нескріплені блоки ненадовго прилипають до скріплених, даючи час нанести розчин. Роздавачі також можуть автоматично наносити розчин.
+
+btw.axle.info=Вали передають механічну енергію. Вал може мати довжину до трьох блоків, після чого потрібен редуктор для подальшої передачі енергії.
+btw.gearbox.info=Редуктори передають механічну енергію. Грань зі стрілками — вхід; вали для передавання енергії можна приєднати до будь-якої іншої грані. Сусідні редуктори не передають енергію безпосередньо один одному: між ними потрібен щонайменше один вал.
+btw.redstone_clutch.info=Редстоунова муфта — особливий вид редуктора, який можна вимкнути редстоуновим сигналом.
+btw.vertical_windmill.info=Вертикальний вітряк — джерело механічної енергії, яке працює, коли його встановлено на ряд вертикальних валів. У Верхньому світі на нього поширюються ті самі обмеження, що й на звичайний вітряк, однак це єдине джерело механічної енергії, що працює в Незері.
+btw.water_wheel.info=Водяне колесо — джерело механічної енергії, яке працює, коли його встановлено на вал у потоці води. Це також єдине джерело енергії, що працює в Енді, де джерела води можна вільно розміщувати.
+btw.windmill.info=Вітряк — джерело механічної енергії, яке працює, коли його встановлено на вал із доступом до відкритого неба. Вітряки досить великі, тому переконайтеся, що для них достатньо місця. На них також впливають грози: під час грози вітряки пошкоджують під'єднані механізми, якщо їх не від'єднати редстоуновою муфтою.
+
+btw.bellows.info=Міхи можна використовувати для роздмухування вогню хібачі в області 3x3 перед ними. Для цього механічну енергію потрібно почергово подавати й вимикати, щоб міхи розширювалися та стискалися, нагнітаючи повітря; зазвичай для цього використовують поворотний стіл як таймер. Міхи також можуть сортувати предмети, здуваючи предмети різної ваги на різну відстань.
+btw.cauldron.info=Казани дозволяють обробляти предмети, зокрема їжу, без витрат палива — потрібен лише вогонь під ними. Для нагрівання підходять багаття або звичайний вогонь; швидкість оброблення зростає зі збільшенням площі вогню до 3x3 блоків під казаном. Роздмухані хібачі відкривають рецепти, для яких потрібна вища температура. Механічною енергією можна перекинути казан, висипавши його вміст.
+btw.crucible.info=Тиглі працюють подібно до казанів, але потребують роздмуханого вогню. Як і в казанах та печах для випалу, оброблення прискорюється зі збільшенням площі вогню до 3x3. Механічною енергією можна перекинути тигель, висипавши його вміст.
+btw.dormant_soulforge.info=У кожній фортеці Незеру можна знайти одну приспану кузню душ. Більше можна створити за допомогою активної кузні душ, але першу потрібно знайти у фортеці.
+btw.dragon_vessel.info=Посудина дракона може зберігати велику кількість досвіду. Щоб вивільнити весь накопичений досвід, подайте на посудину механічну енергію: вона перекинеться й висипле вміст. Посудину дракона можна знайти лише в храмах джунглів.
+btw.dynamite.info=Динаміт — метальний вибуховий предмет, який можна запалити, кинувши його з кресалом на панелі швидкого доступу, або запустивши з роздавача чи роздавача блоків. Кинутий у воду динаміт можна використовувати для риболовлі, щоб отримати багато риби за раз.
+btw.hand_crank.info=Ручний привод може подавати механічну енергію до деяких простих сусідніх механізмів, витрачаючи багато ситості за кожен оберт. Так можна приводити в дію жорно й міхи, а також перекидати казани, тиглі та посудини дракона, щоб висипати їхній вміст.
+btw.hibachi.info=Хібачі створюють вогонь за наявності редстоунового сигналу; цей вогонь досить стабільний для роздмухування. Одні міхи можуть роздмухувати вогонь до дев'яти хібачі в області 3x3.
+btw.kiln.info=Із цегляних блоків можна спорудити піч для випалу кераміки й ефективнішої виплавки. Розмістіть один цегляний блок над роздмуханим хібачі, а потім ще три блоки навколо блока повітря над першою цеглиною. Точна форма споруди не має значення. Піч для випалу може нагріватися від дев'яти хібачі в області 3x3; що їх більше, то вища швидкість.
+btw.millstone.info=Жорно обробляє матеріали шляхом подрібнення. Його можна привести в дію ручним приводом або подати механічну енергію згори чи знизу. Жорно вміщує лише один предмет, тому для автоматичного завантаження потрібна активована лійка над ним. Після завершення оброблення результат викидається у випадковому напрямку навколо жорна, тож усі його боки мають бути вільні.
+btw.piston_shovel.info=Поршнева лопата дозволяє підбирати м'які або нескріплені блоки, якщо штовхнути її в блок поршнем. Блок підбирається цілим, наче за допомогою шовкового дотику, тому так можна, наприклад, зібрати трав'яний блок.
+btw.planter.info=У горщиках можна вирощувати культури без бур'янів. Як і рілля, горщики потребують зволоження, але працюють дещо інакше. Горщики зволожуються лише від води безпосередньо поряд із ними, зате можуть зволожуватися й знизу.
+btw.planter_soul.info=Горщик із піском душ дозволяє саджати рослини, що ростуть на піску душ, в інших вимірах, крім Незеру. Оскільки там немає вільних душ, щоб рослини справді росли, потрібні урни душ. Криваве дерево не продовжить рости після початкового етапу росту.
+btw.saw.info=Пилка розпилює дерев'яні блоки за наявності механічної енергії. Вона також завдає шкоди будь-яким істотам, що контактують із нею, і дуже ефективна як механізм убивства на фермах істот. Ефективність можна збільшити, штовхнувши плаху до пилки, що підвищить шкоду та шанс випадіння голів.
+btw.screw_pump.info=Шнековий насос піднімає воду на один блок. За наявності механічної енергії насос переміщує воду, що надходить через передню грань, на блок угору, викидаючи її згори.
+btw.soul_urn.info=Рецепти фільтрації душ можна виконувати й без урни, але тоді душі вивільняться в довкілля. Кинувши урну душ, ви також вивільните її вміст. У другому випадку душі можуть підживлювати такі рослини, як пекельний наріст чи криваве дерево, або повертати душу зомбі-селянину. Проте вплив душ може негативно позначитися на багатьох мирних істотах і спрутах.
+btw.soulforge.info=Кузня душ використовується для складних рецептів і надає сітку створення 4x4. Її потрібно створити з приспаної кузні душ, одну з яких можна знайти в кожній фортеці Незеру. Більше можна створити за допомогою активної кузні, але першу треба знайти у фортеці.
+btw.turntable.info=Поворотний стіл обертає два блоки над собою та все, що до них прикріплено, наприклад смолоскипи. Поворотні столи можна використовувати разом із редстоуновими смолоскипами як таймери або для складних послідовностей, а також для формування кераміки з глиняних блоків. Натисніть ПКМ порожньою рукою, щоб перемикати швидкість між 1/2, 1, 2 і 4 секундами.
+btw.mining_charge.info=Шахтарський заряд — вибуховий предмет із контрольованішим вибухом, ніж у порохової бочки. Шахтарські заряди можна прикріпити до будь-якої поверхні; вони вибухають у фіксованій області в напрямку цієї поверхні. Зруйновані блоки завжди залишають предмети й зазвичай дають те саме, що й при видобуванні гравцем.
+btw.buddy_block.info=Спостерігач надсилає редстоуновий сигнал у відповідь на оновлення блоків. Будь-яке отримане оновлення блока змушує спостерігач видати редстоуновий імпульс у напрямку виходу.
+btw.block_dispenser.info=Роздавач блоків може автоматично встановлювати й руйнувати блоки. Коли він отримує редстоуновий сигнал, він установлює блок зі свого інвентарю; коли сигнал зникає, підбирає блок перед собою, наче за допомогою шовкового дотику. Блоки встановлюються послідовно, а індикатор в інвентарі показує, який предмет буде встановлено наступним. Роздавач також може засмоктувати курей і вовків та знімати вовну з овець.
+btw.detector_block.info=Детектор видає редстоуновий сигнал, якщо перед ним є блок або істота. Його також можна використовувати разом із лінзою, щоб збільшити дальність виявлення, бездротово передавати редстоуновий сигнал або визначати рівень освітлення.
+btw.lens.info=Лінза проєктує світло джерела, встановленого позаду неї, у вигляді променя. Якщо блок або істота переривають промінь, він закінчується в цьому місці й освітлює довколишню область. Промінь лінзи може виявляти детектор, що дозволяє бездротово передавати редстоунові сигнали або використовувати промінь як розтяжку. Крім того, лінза без джерела світла, спрямована прямо на детектор, працює як датчик освітленості, подаючи сигнал за рівня світла 8 або вище.
+btw.wooden_detector_rail.info=Дерев'яні рейки з датчиком виявляють будь-які вагонетки.
+btw.stone_detector_rail.info=Кам'яні рейки з датчиком виявляють вагонетки, у яких щось є (зокрема істоти або скрині), але не порожні вагонетки.
+btw.steel_detector_rail.info=Сталеві рейки з датчиком виявляють лише вагонетки з гравцем.
+btw.wooden_pressure_plate.info=Дерев'яна натискна плита виявляє будь-які істоти або предмети.
+btw.stone_pressure_plate.info=Кам'яна натискна плита виявляє лише більші істоти, але не предмети.
+btw.steel_pressure_plate.info=Сталева натискна плита виявляє лише гравця.
+btw.light_block.info=Освітлювальний блок — прозорий блок, що випромінює яскраве світло за наявності редстоунового сигналу. Його можна встановити над коноплями замість сонячного світла, щоб їхні верхівки росли вночі та під час дощу. Над пшеницею він дозволяє їй рости під землею. Розмістіть блок рівно на 3 блоки вище від ріллі або горщика (2 блоки простору для росту рослини).
+btw.loom.info=Ткацький верстат дозволяє сплітати кілька предметів у нові. Кожен верстат вміщує рівно один предмет, тому для оброблення кількох предметів одночасно верстати потрібно розміщувати поряд і з'єднувати. З'єднуються лише верстати з механічною енергією, що дозволяє створювати динамічні системи, у яких кількість з'єднаних верстатів можна змінювати для різних рецептів.
+btw.pulley.info=Шків дозволяє створити ліфт. Заповніть його мотузкою, і він поступово випускатиме її знизу. Подайте механічну енергію, щоб змотувати мотузку назад, або редстоуновий сигнал, щоб зафіксувати її на місці.
+btw.platform.info=Блок, який може слугувати ліфтом, якщо з'єднати його з якорем, що піднімається шківом.
+btw.anchor.info=До якоря можна прикріпити мотузку: прикладіть її до якоря, спрямованого вбік або вниз, щоб вона звисала під ним. Найнижчу частину мотузки можна втягнути лівою кнопкою миші. З'єднайте якір із платформою, щоб шків міг переміщувати куб із блоків платформи 5x5x5 навколо якоря.
+btw.rope.info=Мотузку можна розмістити у світі як драбину: спочатку встановіть якір, спрямований вбік або вниз, а потім натисніть на нього з мотузкою в руці. Натиснувши ПКМ на якорі, можна прибрати найнижчу частину звислої мотузки. Щоб підійматися мотузкою, утримуйте кнопку стрибка.
+
+btw.hopper.info=Лійки збирають предмети, що проходять над ними, а за наявності механічної енергії викидають предмети знизу. Проте лійки не можуть витягувати предмети з інвентарів, лише збирати їх у світі. Предмети можна фільтрувати, розмістивши щось у комірці фільтра. Придатні фільтри: драбини, залізні ґрати, люки, решітки, планки, плетені панелі та пісок душ. Деякі фільтри дозволяють розділяти або перетворювати предмети, які проходять крізь них. Докладніше — в описі кожного фільтра.
+btw.ladder.info=Як фільтр лійки драбини пропускають предмети, але затримують блоки.
+btw.iron_bars.info=Як фільтр лійки залізні ґрати пропускають предмети, що складаються в стоси.
+btw.trapdoor.info=Як фільтр лійки люки пропускають малі або довгі предмети, наприклад кістки чи стрижні.
+btw.grate.info=Як фільтр лійки решітки пропускають малі предмети, наприклад кульки глини або вугілля.
+btw.slats.info=Як фільтр лійки планки пропускають тонкі предмети, наприклад папір або нитки.
+btw.wicker_pane.info=Як фільтр лійки плетена панель пропускає дрібні або порошкоподібні предмети, наприклад насіння чи цукор.
+btw.soul_sand.info=Пісок душ — особливий фільтр лійки, що дозволяє відфільтровувати душі з предметів, які їх містять, наприклад подрібненого незерраку. Фільтри з піску душ також можна використовувати для зберігання досвіду й перетворення сфер дракона (червоного досвіду) на звичайний досвід. Якщо фільтрувати душі без урни для їх збирання, сусідні істоти можуть стати одержимими.
+
+btw.arcane_scroll.info=Чарівні сувої можна використовувати в пекельному столі зачарувань, щоб накладати на предмети конкретні зачарування. Більшість сувоїв є рідкісною здобиччю з істот; кожен вид істоти має власне зачарування, яке може випасти. Селяни п'ятого рівня також продають кожен свій унікальний сувій.
+btw.brewing_stand.info=Стійку для зіллєваріння можна знайти лише у відьомських хатинах.
+btw.enchanter.info=Звичайний стіл зачарувань має обмежений набір зачарувань і дозволяє накладати їх лише до 15-го рівня. Для максимальної потужності поряд має бути 30 книжкових полиць. Стіл зачарувань можна знайти лише в пустельних храмах.
+btw.infernal_enchanter.info=Пекельний стіл зачарувань дозволяє накладати будь-які зачарування за допомогою чарівних сувоїв. Кожне зачарування коштує 30 рівнів плюс ще 30 рівнів за кожне вже наявне зачарування на предметі, до максимуму в 4 зачарування. Для кожного рівня потрібна одна книжкова полиця в межах куба 17x17x17 блоків навколо столу; для максимальної ефективності потрібно 120 полиць.
+
+btw.beacon.info=Маяки дають різні ефекти залежно від матеріалу піраміди. У Незері маяк може працювати, якщо над ним відкритий доступ до стелі з корінної породи. Для маяків підходять блоки концентрованого пекельного полум'я, діамантів, гною, смарагдів, ендер-блоки, скло, світлокамінь, золото, залізо, лазурит, блоки павучих очей і сталі душ. Відомості про конкретний ефект є в довідці відповідного блока.
+btw.concentrated_hellfire_block.info=Як матеріал для маяка блоки концентрованого пекельного полум'я надають усім гравцям поблизу вогнестійкість.
+btw.diamond_block.info=Як матеріал для маяка діамантові блоки надають усім гравцям поблизу удачу. Сила удачі зростає з рівнем маяка до максимуму — Удача IV.
+btw.dung_block.info=Як матеріал для маяка блоки гною спричиняють нудоту в усіх гравців поблизу. Цього можна уникнути, одягнувши повний комплект броні зі сталі душ.
+btw.emerald_block.info=Як матеріал для маяка смарагдові блоки надають усім гравцям поблизу ефект здобичі, який також впливає на випадіння предметів з усіх істот, що гинуть поблизу, навіть не від гравця. Сила ефекту зростає з рівнем маяка до максимуму — Здобич IV.
+btw.ender_block.info=Як матеріал для маяка ендер-блоки збільшують появу ендерменів, а також спричиняють появу лусківниць в Енді. Вони дають доступ до ендер-скринь, які працюють по-різному залежно від шару маяка, на якому стоїть скриня. Шари 3x3 та 5x5 — загальні сховища в межах кожного виміру. Шар 7x7 — спільне сховище між вимірами. Шар 9x9 — особисте сховище кожного гравця.
+btw.ender_chest.info=Ендер-скрині потребують маяків з ендер-блоків і працюють по-різному залежно від шару маяка, на якому стоять. Шари 3x3 та 5x5 — загальні сховища в межах кожного виміру. Шар 7x7 — спільне сховище між вимірами. Шар 9x9 — особисте сховище кожного гравця.
+btw.glass.info=Як матеріал для маяка скло не дає жодного ефекту, крім увімкнення декоративного променя маяка.
+btw.glowstone.info=Як матеріал для маяка світлокамінь надає всім гравцям поблизу нічний зір.
+btw.gold_block.info=Як матеріал для маяка золоті блоки надають усім гравцям поблизу поспіх. Сила ефекту зростає з рівнем маяка до максимуму — Поспіх IV.
+btw.iron_block.info=Як матеріал для маяка залізні блоки перенаправляють компаси в межах його дії. Дальність залізного маяка значно більша, ніж у звичайних, а на 4-му рівні стає необмеженою в межах одного виміру.
+btw.lapis_block.info=Як матеріал для маяка лазуритові блоки надають усім гравцям поблизу справжній зір, що дозволяє бачити місця появи ворожих істот, а також чанки, що завжди завантажені біля початкової точки відродження світу.
+btw.spider_eye_block.info=Як матеріал для маяка блоки павучих очей запобігають появі тропічних павуків у межах його дії.
+btw.steel_block.info=Блоки сталі душ стійкі до Візера, тому їх можна використовувати, щоб утримувати його та легко здолати. Крім того, як матеріал для маяка вони слугують якорем: гравець може встановити точку відродження й відродитися біля маяка, якщо загине достатньо близько. На перших двох рівнях дальність обмежена, на 3-му необмежена в межах виміру, а на 4-му — між вимірами.
+
+btw.bow.info=Лук може стріляти гнилими та звичайними стрілами, але надто слабкий для стріл із широким наконечником. Для стрільби потрібні стріли на панелі швидкого доступу. Луки можна зачаровувати лише в пекельному столі зачарувань.
+btw.composite_bow.info=Композитний лук — міцніший різновид лука, який стріляє звичайними стрілами далі й швидше та може стріляти потужнішими стрілами з широким наконечником, хоча дальність останніх не збільшується. Проте композитний лук надто потужний для гнилих стріл: вони миттєво розлітаються на уламки. Для стрільби потрібні стріли на панелі швидкого доступу; зачаровувати луки можна лише в пекельному столі зачарувань.
+btw.rotten_arrow.info=Гнилі стріли, що випадають зі скелетів, набагато слабші за звичайні. Вони завдають значно менше шкоди, летять на коротшу відстань, ламаються при зіткненні з блоком і розлітаються на уламки при спробі вистрілити ними з композитного лука.
+btw.broadhead_arrow.info=Стріли з широким наконечником набагато потужніші за звичайні та завдають більше шкоди. Однак вони надто важкі для звичайного лука: для стрільби потрібен композитний лук.
+
+btw.blood_wood.info=Криваві дерева можна вирощувати лише в Незері на піску душ; вони ростуть значно швидше за інші дерева. Вони безперервно ростуть, заповнюючи доступний простір, навіть після дозрівання саджанця. Саджанці кривавих дерев також самі висаджуються, якщо падають на пісок душ.
+btw.chopping_block.info=Плаху можна штовхнути до пилки, щоб збільшити шкоду, якої пилка завдає істотам, і підвищити шанс випадіння їхніх голів.
+btw.companion_cube.info=Куб-компаньйон можна отримати, засмоктавши вовка роздавачем блоків.
+btw.corpse_eye.info=Око мерця можна використовувати подібно до ока Енду, щоб знайти місце останньої смерті гравця. Око мерця витримує п'ять використань, перш ніж зламається.
+btw.groth.info=Пекельний наріст росте на незерраку та швидко поширюється, запобігаючи появі істот і завдаючи шкоди всім істотам, що ступають на нього. Зрілий наріст під час руйнування також поширює отруйні спори. Сталеві черевики дозволяють ходити по пекельному наросту без шкоди, а повний комплект сталевої броні захищає від отруєння спорами.
+btw.portal.info=Портали до Незеру потрібно запалювати багаттям або вогняним зарядом. Портали поширюють душі в радіусі 16 блоків, негативно впливаючи на мирних істот поблизу, а також спрутів.
+btw.emeraldPile.info=Під час використання предмет утворює частинку пилу, яка летить у напрямку можливого розташування села. Кожен блок, на який вона віддаляється, означає 250 блоків реальної відстані. Якщо до села менше ніж 250 блоків, частинка темнішає, а кожен блок її руху означає 50 блоків відстані. Зважайте, що не всі споруди можуть бути успішно згенеровані.
+btw.diamondPile.info=Під час використання предмет утворює частинку пилу, яка летить у напрямку можливого розташування храму чи відьомської хатини. Кожен блок, на який вона віддаляється, означає 250 блоків реальної відстані. Якщо до споруди менше ніж 250 блоків, частинка темнішає, а кожен блок її руху означає 50 блоків відстані. Зважайте, що не всі споруди можуть бути успішно згенеровані.
+btw.soulSandPile.info=Під час використання в Незері предмет утворює частинки пилу, що летять у напрямку найближчої фортеці Незеру. У Верхньому світі вони летять до активного місця хардкорного відродження. У багатокористувацькій грі це дозволяє визначити напрямок, у якому відродився гравець. Точка хардкорного відродження існує лише 9 хвилин.
+btw.nameTag.info=Натисніть ПКМ із биркою в руці, щоб відкрити меню перейменування. Ціна перейменування — бирка, яку ви кладете у другу комірку. Можна також перейменувати саму бирку, щоб застосувати її до істот.
+
+screenshot.success=Знімок збережено як %s
+screenshot.failure=Не вдалося зберегти знімок: %s
