@@ -4,109 +4,150 @@ tile.fcBlockArcaneVessel.name=Посудина дракона
 tile.fcBlockScrewPump.name=Шнековий насос
 tile.FCBlockFarmlandFertilized.name=Рілля
 tile.fcBlockWoolSlab.name=Вовняна плита
-tile.fcBlockGroth.name=Пекельна желвь
-tile.fcBlockInfernalEnchanter.name=Інфернальний зачарователь
+tile.fcBlockGroth.name=Пекельний наріст
+tile.fcBlockInfernalEnchanter.name=Пекельний стіл зачарувань
 tile.fcBlockSoulforgedSteel.name=Блок сталі душ
-# tile.fcBlockDetectorLogicGlowing.name=Glowing Detector Logic
+tile.fcBlockDetectorLogicGlowing.name=Логічний детектор, що світиться
 tile.fcBlockBloodWoodLeaves.name=Криваве листя
 tile.fcBlockBloodWood.name=Криваве дерево
-tile.fcBlockMiningCharge.name=Гірський заряд
+tile.fcBlockMiningCharge.name=Шахтарський заряд
 tile.fcBlockBuddyBlock.name=Спостерігач
-tile.fcBlockKiln.name=Піч для обпалу
+tile.fcBlockKiln.name=Піч для випалу
 tile.fcBlockAnvil.name=Кузня душ
 tile.fcBlockLightBlock.name=Освітлювальний блок
-tile.fcBlockHibachi.name=Хібачи
+tile.fcBlockHibachi.name=Хібачі
 tile.fcBlockHopper.name=Лійка
 tile.fcBlockSaw.name=Пилка
 tile.fcBlockPlatform.name=Платформа
 tile.fcBlockCement.name=Цемент
 tile.fcBlockPulley.name=Шків
-tile.fcBlockWoodOakMoulding.name=Старий молдінг
-tile.fcBlockWoodOakMoulding.moulding.name=Старий молдінг
+tile.fcBlockWoodOakMoulding.name=Старий профіль
+tile.fcBlockWoodOakMoulding.moulding.name=Старий профіль
 tile.fcBlockCorner.name=Старий куточок
 tile.fcBlockBlockDispenser.name=Роздавач блоків
 tile.fcBlockCauldron.name=Казан
 tile.fcBlockDetectorBlock.name=Детектор
-# tile.fcBlockDetectorLogic.name=Detector Logic
+tile.fcBlockDetectorLogic.name=Логічний детектор
 tile.fcBlockLens.name=Лінза
 tile.fcBlockHemp.name=Конопля
-tile.fcBlockHandCrank.name=Ручка
+tile.fcBlockHandCrank.name=Ручний привод
 tile.fcBlockMillStone.name=Жорно
 tile.fcBlockAnchor.name=Якір
 tile.fcBlockRope.name=Мотузка
-tile.fcBlockOmniSlab.name=Старий сайдінг
+tile.fcBlockOmniSlab.name=Стара обшивка
 tile.fcBlockAxle.name=Вал
 tile.fcBlockAxlePowerSource.name=Обертовий вал
-tile.fcBlockGearBox.name=Муфта
+tile.fcBlockGearBox.name=Редуктор
 tile.fcBlockTurntable.name=Поворотний стіл
 tile.fcBlockBellows.name=Міхи
 tile.fcBlockStokedFire.name=Роздмуханий вогонь
-tile.fcBlockUnfiredPottery.name=Необпалена кераміка
-tile.fcBlockUnfiredPottery.crucible.name=Необпалений тигель
-tile.fcBlockUnfiredPottery.planter.name=Необпалене кашпо
-tile.fcBlockUnfiredPottery.vase.name=Необпалена ваза
-tile.fcBlockUnfiredPottery.urn.name=Необпалена урна
-tile.fcBlockUnfiredPottery.mould.name=Необпалена форма
+tile.fcBlockUnfiredPottery.name=Невипалена кераміка
+tile.fcBlockUnfiredPottery.crucible.name=Невипалений тигель
+tile.fcBlockUnfiredPottery.planter.name=Невипалений горщик
+tile.fcBlockUnfiredPottery.vase.name=Невипалена ваза
+tile.fcBlockUnfiredPottery.urn.name=Невипалена урна
+tile.fcBlockUnfiredPottery.mould.name=Невипалена форма
 tile.fcBlockCrucible.name=Тигель
 tile.fcBlockPlanter.name=Горщик
 tile.fcBlockPlanter.soulSand.name=Горщик з піском душ
 tile.fcBlockVase.name=Ваза
 tile.fcBlockDetectorRailWood.name=Рейки з датчиком
 tile.fcBlockDetectorRailSoulforgedSteel.name=Рейки з датчиком
-tile.fcBlockRottenFlesh.name=Блок гнилої плоті
-tile.fcBlockSoulforgeDormant.name=Спляча кузня душ
+tile.fcBlockRottenFlesh.name=Блок плоті
+tile.fcBlockSoulforgeDormant.name=Приспана кузня душ
 
-tile.fcBlockSmoothstoneStairs.name=Кам'яні сходи
+tile.fcBlockSmoothstoneStairs.stone.name=Кам'яні сходи
 tile.fcBlockSmoothstoneStairs.deepslate.name=Глибокосланцеві сходи
 tile.fcBlockSmoothstoneStairs.blackstone.name=Сходи з чорного каменю
 
-tile.fcBlockRottenFleshSlab.name=Плита з гнилої плоті
-tile.fcBlockBoneSlab.name=Плита з костей
+tile.fcBlockRottenFleshSlab.name=Плита з плоті
+tile.fcBlockBoneSlab.name=Плита з кісток
 tile.fcBlockPumpkinFresh.name=Гарбуз
 tile.fcBlockWoodBloodStairs.name=Сходи з кривавої деревини
-tile.fcBlockLogDamaged.name=Пошкоджена деревина
-tile.fcBlockGrassSparseLoose.name=Sparse Loose Grass Block
+tile.fcBlockLogDamaged.name=Обгризена дубова колода
+tile.fcBlockLogDamagedSpruce.name=Обгризена ялинова колода
+tile.fcBlockLogDamagedBirch.name=Обгризена березова колода
+tile.fcBlockLogDamagedJungle.name=Обгризена тропічна колода
+tile.fcBlockGrassSparseLoose.name=Пухкий блок із рідкою травою
 tile.fcBlockDirtLoose.name=Пухка земля
 tile.fcBlockDirtLooseSlab.name=Пухка земляна плита
+tile.fcBlockGrassSlabSparseLoose.name=Пухка плита з рідкою травою
+tile.fcBlockFarmlandFertilizedNew.name=Рілля
 tile.fcBlockCampfire.name=Багаття
 tile.fcBlockUnfiredBrick.name=Сира цегла
 tile.fcBlockCookedBrick.name=Цегла
-tile.fcBlockBrickLoose.name=Хитка цегла
-tile.fcBlockBrickLooseSlab.name=Хитка цегляна плита
+tile.fcBlockBrickLoose.name=Нескріплена цегла
+tile.fcBlockBrickLooseSlab.name=Нескріплена цегляна плита
 
-tile.fcBlockCobblestoneLoose.name=Рихлий кругляк
-tile.fcBlockCobblestoneLoose.deepslate.name=Рихлий глибосланець
-tile.fcBlockCobblestoneLoose.blackstone.name=Рихлий чорний камень
+tile.bucket.name=Відро
+tile.bucketWater.name=Відро води
+tile.fcItemBucketCement.name=Відро цементу
+tile.fcBlockBucketMilk.name=Відро молока
+tile.fcBlockBucketMilkChocolate.name=Відро шоколадного молока
+tile.fcBlockMilk.name=Молоко
+tile.fcBlockMilkChocolate.name=Шоколадне молоко
 
-tile.fcBlockCobblestoneLooseSlab.name=Плита з рихлого кругляку
-tile.fcBlockCobblestoneLooseSlab.deepslate.name=Плита з рихлого глибокосланцю
-tile.fcBlockCobblestoneLooseSlab.blackstone.name=Плита з рихлого чорного каменю
+tile.fcBlockWheatCrop.name=Пшениця
+tile.fcBlockWheatCropTop.name=Пшениця
+tile.fcBlockReedRoots.name=Коріння цукрової тростини
+tile.fcBlockCarrots.name=Морква
+tile.fcBlockCarrotFlowers.name=Морква
+tile.fcBlockShaft.name=Стрижень
 
-tile.fcBlockLooseFurnaceBrick.name=Хитка цегляна піч
+tile.fcBlockCandle_plain.name=Свічка без барвника
+tile.fcBlockCandle_black.name=Чорна свічка
+tile.fcBlockCandle_red.name=Червона свічка
+tile.fcBlockCandle_green.name=Зелена свічка
+tile.fcBlockCandle_brown.name=Коричнева свічка
+tile.fcBlockCandle_blue.name=Синя свічка
+tile.fcBlockCandle_purple.name=Фіолетова свічка
+tile.fcBlockCandle_cyan.name=Бірюзова свічка
+tile.fcBlockCandle_lightGray.name=Світло-сіра свічка
+tile.fcBlockCandle_gray.name=Сіра свічка
+tile.fcBlockCandle_pink.name=Рожева свічка
+tile.fcBlockCandle_lime.name=Лаймова свічка
+tile.fcBlockCandle_yellow.name=Жовта свічка
+tile.fcBlockCandle_lightBlue.name=Світло-блакитна свічка
+tile.fcBlockCandle_magenta.name=Пурпурова свічка
+tile.fcBlockCandle_orange.name=Помаранчева свічка
+tile.fcBlockCandle_white.name=Біла свічка
+
+tile.fcBlockCobblestoneLoose.stone.name=Нескріплений кругляк
+tile.fcBlockCobblestoneLoose.deepslate.name=Нескріплений кругляк з глибокосланцю
+tile.fcBlockCobblestoneLoose.blackstone.name=Нескріплений чорнокам'яний кругляк
+
+tile.fcBlockCobblestoneLooseSlab.stone.name=Плита з нескріпленого кругляку
+tile.fcBlockCobblestoneLooseSlab.deepslate.name=Плита з нескріпленого глибокосланцевого кругляку
+tile.fcBlockCobblestoneLooseSlab.blackstone.name=Плита з нескріпленого чорнокам'яного кругляку
+
+tile.fcBlockLooseFurnaceBrick.name=Нескріплена цегляна піч
 tile.fcBlockFurnaceBrick.name=Цегляна піч
-tile.fcBlockTorchFiniteIdle.name=Грубий смолоскип
-tile.fcBlockTorchFiniteBurning.name=Палаючий грубий смолоскип
+tile.fcBlockTorchFiniteIdle.name=Примітивний смолоскип
+tile.fcBlockTorchFiniteBurning.name=Запалений примітивний смолоскип
 tile.fcBlockStoneRough.name=Грубий камінь
 tile.fcBlockWorkStump.name=Пень-верстак
-tile.fcBlockBasketWicker.name=Кошик
-tile.fcBlockLogSpike.name=Колодний шип
+tile.fcBlockBasketWicker.name=Плетений кошик
+tile.fcBlockLogSpike.name=Дубовий кіл
+tile.fcBlockLogSpikeSpruce.name=Ялиновий кіл
+tile.fcBlockLogSpikeBirch.name=Березовий кіл
+tile.fcBlockLogSpikeJungle.name=Кіл із тропічної деревини
 tile.fcBlockTorchIdle.name=Незапалений смолоскип
-tile.fcBlockUnfiredClay.name=Сира глина
-tile.fcBlockNetherSludge.name=Блок незерського слизу
+tile.fcBlockUnfiredClay.name=Блок глини
+tile.fcBlockNetherSludge.name=Блок пекельного шламу
 tile.fcBlockMyceliumSlab.name=Плита з міцелію
 tile.fcBlockBrickLooseStairs.name=Нескріплені цегляні сходи
 tile.fcBlockBoxBark.name=Коробка з кори
 
-tile.fcBlockCobblestoneLooseStairs.stone.name=Сходи з рихлого кругляку
-tile.fcBlockCobblestoneLooseStairs.deepslate.name=Сходи з рихлого глибокосланцю
-tile.fcBlockCobblestoneLooseStairs.blackstone.name=Сходи з рихлого чорного каменю
+tile.fcBlockCobblestoneLooseStairs.stone.name=Сходи з нескріпленого кругляку
+tile.fcBlockCobblestoneLooseStairs.deepslate.name=Сходи з нескріпленого глибокосланцевого кругляку
+tile.fcBlockCobblestoneLooseStairs.blackstone.name=Сходи з нескріпленого чорнокам'яного кругляку
 
 tile.fcBlockCobblestoneStairs.stone.name=Сходи з кругляку
-tile.fcBlockCobblestoneStairs.deepslate.name=Сходи з глибокосланцю
-tile.fcBlockCobblestoneStairs.blackstone.name=Сходи з чорного каменю
+tile.fcBlockCobblestoneStairs.deepslate.name=Сходи з глибокосланцевого кругляку
+tile.fcBlockCobblestoneStairs.blackstone.name=Сходи з чорнокам'яного кругляку
 
-tile.fcBlockLogSmouldering.name=Тліюче дерево
-tile.fcBlockWoodCinders.name=Жар
+tile.fcBlockLogSmouldering.name=Тліюча колода
+tile.fcBlockWoodCinders.name=Жарини
 tile.fcBlockStumpCharred.name=Обвуглений пень
 tile.fcBlockAshGroundCover.name=Попіл
 tile.fcBlockSnowLoose.name=Пухкий сніг
@@ -117,33 +158,35 @@ tile.fcBlockLadder.name=Драбина
 tile.fcBlockLadderOnFire.name=Палаюча драбина
 tile.fcBlockShovel.name=Поршнева лопата
 tile.fcBlockHamper.name=Великий кошик
-tile.fcBlockCreeperOysters.name=Блок із ракушок кріпера
-tile.fcBlockCreeperOystersSlab.name=Плита з ракушок кріпера
+tile.fcBlockCreeperOysters.name=Блок з устриць кріпера
+tile.fcBlockCreeperOystersSlab.name=Плита з устриць кріпера
 tile.fcBlockTorchNetherBurning.name=Палаючий смолоскип
-tile.fcBlockRedstoneClutch.name=Блокувальна муфта
+tile.fcBlockRedstoneClutch.name=Редстоунова муфта
 tile.fcBlockSpikeIron.name=Залізний шип
 tile.fcBlockLightningRod.name=Громовідвід
+tile.fcBlockToolPlaced.name=Розміщене знаряддя
+tile.fcBlockStake.name=Кілок
 
-tile.fcBlockStoneBrickLoose.stone.name=Рихла кам'яна цегла
-tile.fcBlockStoneBrickLoose.deepslate.name=Рихла цегла з глибокосланцю
-tile.fcBlockStoneBrickLoose.blackstone.name=Рихла чорнокам'яна цегла
+tile.fcBlockStoneBrickLoose.stone.name=Нескріплена кам'яна цегла
+tile.fcBlockStoneBrickLoose.deepslate.name=Нескріплена цегла з глибокосланцю
+tile.fcBlockStoneBrickLoose.blackstone.name=Нескріплена чорнокам'яна цегла
 
-tile.fcBlockStoneBrickLooseSlab.stone.name=Плита з рихлої кам'яної цегли
-tile.fcBlockStoneBrickLooseSlab.deepslate.name=Плита з рихлої цегли з глибокосланцю
-tile.fcBlockStoneBrickLooseSlab.blackstone.name=Плита з рихлої чорнокам'яної цегли
+tile.fcBlockStoneBrickLooseSlab.stone.name=Плита з нескріпленої кам'яної цегли
+tile.fcBlockStoneBrickLooseSlab.deepslate.name=Плита з нескріпленої цегли з глибокосланцю
+tile.fcBlockStoneBrickLooseSlab.blackstone.name=Плита з нескріпленої чорнокам'яної цегли
 
-tile.fcBlockStoneBrickLooseStairs.stone.name=Сходи з рихлої кам'яної цегли
-tile.fcBlockStoneBrickLooseStairs.deepslate.name=Сходи з рихлої цегли з глибокосланцю
-tile.fcBlockStoneBrickLooseStairs.blackstone.name=Сходи з рихлої чорнокам'яної цегли
+tile.fcBlockStoneBrickLooseStairs.stone.name=Сходи з нескріпленої кам'яної цегли
+tile.fcBlockStoneBrickLooseStairs.deepslate.name=Сходи з нескріпленої цегли з глибокосланцю
+tile.fcBlockStoneBrickLooseStairs.blackstone.name=Сходи з нескріпленої чорнокам'яної цегли
 
 tile.fcBlockStoneBrickStairs.stone.name=Сходи з кам'яної цегли
 tile.fcBlockStoneBrickStairs.deepslate.name=Сходи з цегли з глибокосланцю
 tile.fcBlockStoneBrickStairs.blackstone.name=Сходи з чорнокам'яної цегли
 
-tile.fcBlockNetherBrickLoose.name=Рихла незерська цегла
-tile.fcBlockNetherBrickLooseSlab.name=Плита з рихлої незерської цегли
-tile.fcBlockNetherBrickLooseStairs.name=Сходи з рихлої незерської цегли
-tile.fcBlockNetherrackFalling.name=Падаючий пекельний камінь
+tile.fcBlockNetherBrickLoose.name=Нескріплена пекельна цегла
+tile.fcBlockNetherBrickLooseSlab.name=Плита з нескріпленої пекельної цегли
+tile.fcBlockNetherBrickLooseStairs.name=Сходи з нескріпленої пекельної цегли
+tile.fcBlockNetherrackFalling.name=Сипкий незеррак
 tile.fcBlockLavaPillow.name=Лавова подушка
 tile.fcBlockChunkOreStorageIron.name=Блок залізної руди
 tile.fcBlockChunkOreStorageGold.name=Блок золотої руди
@@ -158,45 +201,78 @@ tile.fcBlockFarmlandNew.name=Рілля
 tile.fcBlockPlanterSoil.name=Горщик із землею
 
 tile.fcBlockSilverfishStone.stone.name=Заражений камінь
-tile.fcBlockSilverfishCobblestone.stone.name=Заражена бруківка
+tile.fcBlockSilverfishCobblestone.stone.name=Заражений кругляк
 tile.fcBlockSilverfishStoneBrick.stone.name=Заражена кам'яна цегла
-tile.fcBlockSilverfishStoneBrickMossy.stone.name=Заражена мохова кам'яна цегла
+tile.fcBlockSilverfishStoneBrickMossy.stone.name=Заражена замшіла кам'яна цегла
 tile.fcBlockSilverfishStoneCracked.stone.name=Заражена потріскана кам'яна цегла
 tile.fcBlockSilverfishStoneChiseled.stone.name=Заражена різьблена кам'яна цегла
 
 tile.fcBlockSilverfishStone.deepslate.name=Заражений глибокосланець
-tile.fcBlockSilverfishCobblestone.deepslate.name=Заражена бруківка з глибокосланцю
+tile.fcBlockSilverfishCobblestone.deepslate.name=Заражений кругляк із глибокосланцю
 tile.fcBlockSilverfishStoneBrick.deepslate.name=Заражена цегла з глибокосланцю
-tile.fcBlockSilverfishStoneBrickMossy.deepslate.name=Заражена мохова цегла з глибокосланцю
+tile.fcBlockSilverfishStoneBrickMossy.deepslate.name=Заражена замшіла цегла з глибокосланцю
 tile.fcBlockSilverfishStoneCracked.deepslate.name=Заражена потріскана цегла з глибокосланцю
 tile.fcBlockSilverfishStoneChiseled.deepslate.name=Заражена різьблена цегла з глибокосланцю
 
-tile.fcBlockSilverfishStone.blackstone.name=Заражений чорнокамінь
-tile.fcBlockSilverfishCobblestone.blackstone.name=Заражена бруківка з чорнокаменю
+tile.fcBlockSilverfishStone.blackstone.name=Заражений чорний камінь
+tile.fcBlockSilverfishCobblestone.blackstone.name=Заражений чорнокам'яний кругляк
 tile.fcBlockSilverfishStoneBrick.blackstone.name=Заражена чорнокам'яна цегла
-tile.fcBlockSilverfishStoneBrickMossy.blackstone.name=Заражена мохова чорнокам'яна цегла
+tile.fcBlockSilverfishStoneBrickMossy.blackstone.name=Заражена замшіла чорнокам'яна цегла
 tile.fcBlockSilverfishStoneCracked.blackstone.name=Заражена потріскана чорнокам'яна цегла
 tile.fcBlockSilverfishStoneChiseled.blackstone.name=Заражена різьблена чорнокам'яна цегла
 
-tile.fcBlockClay.name=Глиняна руда
+tile.fcBlockSilverfishWhiteStone.name=Заражений білий камінь
+tile.fcBlockSilverfishWhiteCobble.name=Заражений білий кругляк
+tile.fcBlockSilverfishWhiteStoneBrick.name=Заражена цегла з білого каменю
+tile.fcBlockSilverfishWhiteStoneBrickMossy.name=Заражена замшіла цегла з білого каменю
+tile.fcBlockSilverfishWhiteStoneBrickCracked.name=Заражена потріскана цегла з білого каменю
+tile.fcBlockSilverfishWhiteStoneBrickChiseled.name=Заражена різьблена цегла з білого каменю
+
+tile.fcBlockClay.name=Поклад глини
 tile.fcBlockGrassSlab.name=Трав'яна плита
 tile.fcBlockBedroll.name=Спальний мішок
 tile.fcBlockBedrollOld.name=Старий спальний мішок
 tile.fcBlockBed.name=Ліжко
 tile.fcBlockSpiderEye.name=Блок очей павука
 tile.fcBlockSpiderEyeSlab.name=Плита з очей павука
+tile.fcBlockNitre.name=Блок селітри
+tile.fcBlockNitreSlab.name=Плита із селітри
 tile.fcBlockSaplingOak.name=Дубовий саджанець
-tile.fcBlockSaplingOak.mature.name=Дорослий дубовий саджанець
+tile.fcBlockSaplingOak.mature.name=Зрілий дубовий саджанець
 tile.fcBlockSaplingSpruce.name=Ялиновий саджанець
-tile.fcBlockSaplingSpruce.mature.name=Дорослий ялиновий саджанець
+tile.fcBlockSaplingSpruce.mature.name=Зрілий ялиновий саджанець
 tile.fcBlockSaplingBirch.name=Березовий саджанець
-tile.fcBlockSaplingBirch.mature.name=Дорослий березовий саджанець
-tile.fcBlockSaplingJungle.name=Джунглевий саджанець
-tile.fcBlockSaplingJungle.mature.name=Дорослий джунглевий саджанець
+tile.fcBlockSaplingBirch.mature.name=Зрілий березовий саджанець
+tile.fcBlockSaplingJungle.name=Тропічний саджанець
+tile.fcBlockSaplingJungle.mature.name=Зрілий тропічний саджанець
 tile.fcBlockMushroomCap.name=Грибний блок
-tile.fcBlockLoom.name=Верстат для ткацтва
+tile.fcBlockLoom.name=Ткацький верстат
 tile.fcBlockCharcoal.name=Блок деревного вугілля
-tile.fcBlockNethercoal.name=Блок незерського вугілля
+tile.fcBlockNethercoal.name=Блок пекельного вугілля
+
+tile.fcBlockWhiteStoneBlock.name=Білий камінь
+tile.fcBlockWhiteStoneRough.name=Грубий білий камінь
+tile.fcBlockWhiteStoneSlab.name=Плита з білого каменю
+tile.fcBlockWhiteCobbleStairs.name=Сходи з білого кругляку
+tile.fcBlockMossyWhiteCobble.name=Замшілий білий кругляк
+tile.fcBlockWhiteCobbleWall.normal.name=Стіна з білого кругляку
+tile.fcBlockWhiteCobbleWall.mossy.name=Стіна із замшілого білого кругляку
+
+tile.fcBlockWhiteCobbleLoose.whitestone.name=Нескріплений білий кругляк
+tile.fcBlockWhiteCobbleLooseStairs.name=Сходи з нескріпленого білого кругляку
+tile.fcBlockWhiteCobbleLooseSlab.name=Плита з нескріпленого білого кругляку
+
+tile.fcBlockWhiteStoneBrickLoose.name=Нескріплена цегла з білого каменю
+tile.fcBlockWhiteStoneBrickLooseStairs.name=Сходи з нескріпленої цегли з білого каменю
+tile.fcBlockWhiteStoneBrickLooseSlab.name=Плита з нескріпленої цегли з білого каменю
+
+tile.fcBlockWhiteStoneBrick.name=Цегла з білого каменю
+tile.fcBlockWhiteStoneBrick.normal.name=Цегла з білого каменю
+tile.fcBlockWhiteStoneBrick.mossy.name=Замшіла цегла з білого каменю
+tile.fcBlockWhiteStoneBrick.cracked.name=Потріскана цегла з білого каменю
+tile.fcBlockWhiteStoneBrick.chiseled.name=Різьблена цегла з білого каменю
+tile.fcBlockWhiteStoneBrickStairs.name=Сходи з цегли з білого каменю
+tile.fcBlockWhiteStoneBrickSlab.name=Плита з цегли з білого каменю
 
 # BTW Complex Blocks
 
@@ -204,79 +280,79 @@ tile.fcBlockCompanionCube.cube.name=Куб-компаньйон
 tile.fcBlockCompanionCube.slab.name=Плита-компаньйон
 tile.fcBlockAestheticOpaque.name=Декоративні суцільні блоки
 tile.fcBlockAestheticOpaque.wicker.name=Старий плетений блок
-tile.fcBlockAestheticOpaque.dung.name=Старий гнойовий блок
-tile.fcBlockAestheticOpaque.steel.name=Блок душекованої сталі
-tile.fcBlockAestheticOpaque.hellfire.name=Блок концентрованого пекельного вогню
+tile.fcBlockAestheticOpaque.dung.name=Старий блок гною
+tile.fcBlockAestheticOpaque.steel.name=Блок сталі душ
+tile.fcBlockAestheticOpaque.hellfire.name=Блок концентрованого пекельного полум'я
 tile.fcBlockAestheticOpaque.padding.name=Блок набивки
 tile.fcBlockAestheticOpaque.soap.name=Мильний блок
 tile.fcBlockAestheticOpaque.rope.name=Котушка мотузки
 tile.fcBlockAestheticOpaque.flint.name=Блок кременю
 tile.fcBlockAestheticOpaque.whitestone.name=Білий камінь
-tile.fcBlockAestheticOpaque.whitecobble.name=Біла бруківка
+tile.fcBlockAestheticOpaque.whitecobble.name=Білий кругляк
 tile.fcBlockAestheticOpaque.barrel.name=Бочка
-tile.fcBlockAestheticOpaque.choppingblockbloody.name=Кривавий рубальний блок
-tile.fcBlockAestheticOpaque.choppingblock.name=Рубальний блок
+tile.fcBlockAestheticOpaque.choppingblockbloody.name=Закривавлена плаха
+tile.fcBlockAestheticOpaque.choppingblock.name=Плаха
 tile.fcBlockAestheticOpaque.enderblock.name=Ендер-блок
-tile.fcBlockAestheticOpaque.bone.name=Блок кістки
-tile.fcBlockAestheticNonOpaque.name=Декоративні прозорі блоки
+tile.fcBlockAestheticOpaque.bone.name=Блок кісток
+tile.fcBlockAestheticNonOpaque.name=Декоративні несуцільні блоки
 tile.fcBlockAestheticNonOpaque.urn.name=Урна
 tile.fcBlockAestheticNonOpaque.column.name=Стара колона
 tile.fcBlockAestheticNonOpaque.pedestal.name=Старий постамент
 tile.fcBlockAestheticNonOpaque.table.name=Старий стіл
 tile.fcBlockAestheticNonOpaque.wickerslab.name=Стара плетена плита
-tile.fcBlockAestheticNonOpaque.whitecobbleslab.name=Плита з білої бруківки
-tile.fcBlockAestheticNonOpaque.lightningrod.name=Старий душекований стрижень
+tile.fcBlockAestheticNonOpaque.whitecobbleslab.name=Плита з білого кругляку
+tile.fcBlockAestheticNonOpaque.lightningrod.name=Старий громовідвід зі сталі душ
 tile.fcBlockAestheticVegetation.name=Декоративна рослинність
-tile.fcBlockAestheticVegetation.vinetrap.name=Ловець лози
+tile.fcBlockAestheticVegetation.vinetrap.name=Пастка з ліан
 tile.fcBlockAestheticVegetation.bloodwoodsapling.name=Саджанець кривавого дерева
 tile.fcBlockAestheticVegetation.bloodleaves.name=Листя кривавого дерева
 
 tile.fcWoodSpruceSiding.oak.name=Дубова дерев'яна обшивка
 tile.fcWoodSpruceSiding.spruce.name=Ялинова дерев'яна обшивка
 tile.fcWoodSpruceSiding.birch.name=Березова дерев'яна обшивка
-tile.fcWoodSpruceSiding.jungle.name=Джунглева дерев'яна обшивка
+tile.fcWoodSpruceSiding.jungle.name=Тропічна дерев'яна обшивка
 tile.fcWoodSpruceSiding.blood.name=Обшивка з кривавого дерева
 
 tile.fcWoodSpruceMoulding.oak.name=Дубовий профіль
 tile.fcWoodSpruceMoulding.spruce.name=Ялиновий профіль
 tile.fcWoodSpruceMoulding.birch.name=Березовий профіль
-tile.fcWoodSpruceMoulding.jungle.name=Джунглевий профіль
+tile.fcWoodSpruceMoulding.jungle.name=Тропічний профіль
 tile.fcWoodSpruceMoulding.blood.name=Профіль з кривавого дерева
 
 tile.fcWoodBirchSiding.oak.name=Дубовий кут
 tile.fcWoodBirchSiding.spruce.name=Ялиновий кут
 tile.fcWoodBirchSiding.birch.name=Березовий кут
-tile.fcWoodBirchSiding.jungle.name=Джунглевий кут
+tile.fcWoodBirchSiding.jungle.name=Тропічний кут
 tile.fcWoodBirchSiding.blood.name=Кут з кривавого дерева
 
 tile.fcWoodBirchMoulding.oak.pedestal.name=Дубовий постамент
 tile.fcWoodBirchMoulding.spruce.pedestal.name=Ялиновий постамент
 tile.fcWoodBirchMoulding.birch.pedestal.name=Березовий постамент
-tile.fcWoodBirchMoulding.jungle.pedestal.name=Джунглевий постамент
+tile.fcWoodBirchMoulding.jungle.pedestal.name=Тропічний постамент
 tile.fcWoodBirchMoulding.blood.pedestal.name=Постамент з кривавого дерева
 
 tile.fcWoodBirchMoulding.oak.column.name=Дубова колона
 tile.fcWoodBirchMoulding.spruce.column.name=Ялинова колона
 tile.fcWoodBirchMoulding.birch.column.name=Березова колона
-tile.fcWoodBirchMoulding.jungle.column.name=Джунглева колона
+tile.fcWoodBirchMoulding.jungle.column.name=Тропічна колона
 tile.fcWoodBirchMoulding.blood.column.name=Колона з кривавого дерева
 
 tile.fcWoodBirchMoulding.oak.table.name=Дубовий стіл
 tile.fcWoodBirchMoulding.spruce.table.name=Ялиновий стіл
 tile.fcWoodBirchMoulding.birch.table.name=Березовий стіл
-tile.fcWoodBirchMoulding.jungle.table.name=Джунглевий стіл
+tile.fcWoodBirchMoulding.jungle.table.name=Тропічний стіл
 tile.fcWoodBirchMoulding.blood.table.name=Стіл з кривавого дерева
 
 tile.fcWoodJungleSiding.oak.bench.name=Дубова лавка
 tile.fcWoodJungleSiding.spruce.bench.name=Ялинова лавка
 tile.fcWoodJungleSiding.birch.bench.name=Березова лавка
-tile.fcWoodJungleSiding.jungle.bench.name=Джунглева лавка
+tile.fcWoodJungleSiding.jungle.bench.name=Тропічна лавка
 tile.fcWoodJungleSiding.blood.bench.name=Лавка з кривавого дерева
 
 tile.fcWoodJungleSiding.oak.fence.name=Дубовий паркан
 tile.fcWoodJungleSiding.spruce.fence.name=Ялиновий паркан
 tile.fcWoodJungleSiding.birch.fence.name=Березовий паркан
-tile.fcWoodJungleSiding.jungle.fence.name=Джунглевий паркан
+tile.fcWoodJungleSiding.jungle.fence.name=Тропічний паркан
 tile.fcWoodJungleSiding.blood.fence.name=Паркан з кривавого дерева
 
 tile.fcBlockSidingQuartz.name=Обшивка та кутові елементи
@@ -302,15 +378,15 @@ tile.fcStoneBrickMoulding.pedestal.name=Постамент з кам'яної ц
 tile.fcStoneBrickMoulding.table.name=Стіл з кам'яної цегли
 
 tile.fcDeepslateBrickSiding.name=Обшивка та кутові елементи
-tile.fcDeepslateBrickSiding.siding.name=Обшивка з цегли глибокосланцю
-tile.fcDeepslateBrickSiding.corner.name=Кут з цегли глибокосланцю
-tile.fcDeepslateBrickSiding.bench.name=Лавка з цегли глибокосланцю
-tile.fcDeepslateBrickSiding.fence.name=Стіна з цегли глибокосланцю
+tile.fcDeepslateBrickSiding.siding.name=Обшивка з цегли з глибокосланцю
+tile.fcDeepslateBrickSiding.corner.name=Кут з цегли з глибокосланцю
+tile.fcDeepslateBrickSiding.bench.name=Лавка з цегли з глибокосланцю
+tile.fcDeepslateBrickSiding.fence.name=Стіна з цегли з глибокосланцю
 tile.fcDeepslateBrickMoulding.name=Профілі та декоративні елементи
-tile.fcDeepslateBrickMoulding.moulding.name=Профіль з цегли глибокосланцю
-tile.fcDeepslateBrickMoulding.column.name=Колона з цегли глибокосланцю
-tile.fcDeepslateBrickMoulding.pedestal.name=Постамент з цегли глибокосланцю
-tile.fcDeepslateBrickMoulding.table.name=Стіл з цегли глибокосланцю
+tile.fcDeepslateBrickMoulding.moulding.name=Профіль з цегли з глибокосланцю
+tile.fcDeepslateBrickMoulding.column.name=Колона з цегли з глибокосланцю
+tile.fcDeepslateBrickMoulding.pedestal.name=Постамент з цегли з глибокосланцю
+tile.fcDeepslateBrickMoulding.table.name=Стіл з цегли з глибокосланцю
 
 tile.fcBlackstoneBrickSiding.name=Обшивка та кутові елементи
 tile.fcBlackstoneBrickSiding.siding.name=Обшивка з чорнокам'яної цегли
@@ -334,19 +410,30 @@ tile.fcWhiteStoneMoulding.column.name=Колона з білого каменю
 tile.fcWhiteStoneMoulding.pedestal.name=Постамент з білого каменю
 tile.fcWhiteStoneMoulding.table.name=Стіл з білого каменю
 
+tile.fcWhiteStoneBrickSiding.name=Обшивка та кутові елементи
+tile.fcWhiteStoneBrickSiding.siding.name=Обшивка з цегли з білого каменю
+tile.fcWhiteStoneBrickSiding.corner.name=Кут з цегли з білого каменю
+tile.fcWhiteStoneBrickSiding.bench.name=Лавка з цегли з білого каменю
+tile.fcWhiteStoneBrickSiding.fence.name=Стіна з цегли з білого каменю
+tile.fcWhiteStoneBrickMoulding.name=Профілі та декоративні елементи
+tile.fcWhiteStoneBrickMoulding.moulding.name=Профіль з цегли з білого каменю
+tile.fcWhiteStoneBrickMoulding.column.name=Колона з цегли з білого каменю
+tile.fcWhiteStoneBrickMoulding.pedestal.name=Постамент з цегли з білого каменю
+tile.fcWhiteStoneBrickMoulding.table.name=Стіл з цегли з білого каменю
+
 tile.fcBlockWhiteStoneStairs.smooth.name=Сходи з білого каменю
 tile.fcBlockWhiteStoneStairs.cobble.name=Сходи з білого кругляку
 
 tile.fcNetherBrickSiding.name=Обшивка та кутові елементи
-tile.fcNetherBrickSiding.siding.name=Обшивка з незерської цегли
-tile.fcNetherBrickSiding.corner.name=Кут з незерської цегли
-tile.fcNetherBrickSiding.bench.name=Лавка з незерської цегли
-tile.fcNetherBrickSiding.fence.name=Стіна з незерської цегли
+tile.fcNetherBrickSiding.siding.name=Обшивка з пекельної цегли
+tile.fcNetherBrickSiding.corner.name=Кут з пекельної цегли
+tile.fcNetherBrickSiding.bench.name=Лавка з пекельної цегли
+tile.fcNetherBrickSiding.fence.name=Стіна з пекельної цегли
 tile.fcNetherBrickMoulding.name=Профілі та декоративні елементи
-tile.fcNetherBrickMoulding.moulding.name=Профіль з незерської цегли
-tile.fcNetherBrickMoulding.column.name=Колона з незерської цегли
-tile.fcNetherBrickMoulding.pedestal.name=Постамент з незерської цегли
-tile.fcNetherBrickMoulding.table.name=Стіл з незерської цегли
+tile.fcNetherBrickMoulding.moulding.name=Профіль з пекельної цегли
+tile.fcNetherBrickMoulding.column.name=Колона з пекельної цегли
+tile.fcNetherBrickMoulding.pedestal.name=Постамент з пекельної цегли
+tile.fcNetherBrickMoulding.table.name=Стіл з пекельної цегли
 
 tile.fcBrickSiding.name=Обшивка та кутові елементи
 tile.fcBrickSiding.siding.name=Обшивка з цегли
@@ -382,15 +469,15 @@ tile.fcStoneMoulding.deepslate.pedestal.name=Постамент з глибок�
 tile.fcStoneMoulding.deepslate.table.name=Стіл з глибокосланцю
 
 tile.fcStoneSiding.blackstone.name=Обшивка та кутові елементи
-tile.fcStoneSiding.blackstone.siding.name=Обшивка з чорнокаменю
-tile.fcStoneSiding.blackstone.corner.name=Кут з чорнокаменю
-tile.fcStoneSiding.blackstone.bench.name=Лавка з чорнокаменю
-tile.fcStoneSiding.blackstone.fence.name=Стіна з чорнокаменю
+tile.fcStoneSiding.blackstone.siding.name=Обшивка з чорного каменю
+tile.fcStoneSiding.blackstone.corner.name=Кут з чорного каменю
+tile.fcStoneSiding.blackstone.bench.name=Лавка з чорного каменю
+tile.fcStoneSiding.blackstone.fence.name=Стіна з чорного каменю
 tile.fcStoneMoulding.blackstone.name=Профілі та декоративні елементи
-tile.fcStoneMoulding.blackstone.moulding.name=Профіль з чорнокаменю
-tile.fcStoneMoulding.blackstone.column.name=Колона з чорнокаменю
-tile.fcStoneMoulding.blackstone.pedestal.name=Постамент з чорнокаменю
-tile.fcStoneMoulding.blackstone.table.name=Стіл з чорнокаменю
+tile.fcStoneMoulding.blackstone.moulding.name=Профіль з чорного каменю
+tile.fcStoneMoulding.blackstone.column.name=Колона з чорного каменю
+tile.fcStoneMoulding.blackstone.pedestal.name=Постамент з чорного каменю
+tile.fcStoneMoulding.blackstone.table.name=Стіл з чорного каменю
 
 tile.fcSandstoneSiding.name=Обшивка та кутові елементи
 tile.fcSandstoneSiding.siding.name=Обшивка з пісковику
@@ -403,9 +490,9 @@ tile.fcSandstoneMoulding.column.name=Колона з пісковику
 tile.fcSandstoneMoulding.pedestal.name=Постамент з пісковику
 tile.fcSandstoneMoulding.table.name=Стіл з пісковику
 
-tile.fcBlockAestheticOpaqueEarth.name=Декоративна суцільна земля
-tile.fcBlockAestheticOpaqueEarth.blight.name=Порча
-tile.fcBlockAestheticOpaqueEarth.blight3.name=Зріла порча
+tile.fcBlockAestheticOpaqueEarth.name=Декоративні земляні блоки
+tile.fcBlockAestheticOpaqueEarth.blight.name=Зараза
+tile.fcBlockAestheticOpaqueEarth.blight3.name=Зріла зараза
 tile.fcBlockAestheticOpaqueEarth.packed.name=Ущільнена земля
 tile.fcBlockAestheticOpaqueEarth.dung.name=Блок гною
 tile.fcBlockSlabDirt.name=Плита з ґрунту
@@ -448,22 +535,22 @@ tile.stonebrick.stone.name=Кругляк
 tile.stonebrick.deepslate.name=Кругляк з глибокосланцю
 tile.stonebrick.blackstone.name=Чорнокам'яний кругляк
 
-tile.stoneMoss.stone.name=Моховий кругляк
-tile.stoneMoss.deepslate.name=Моховий кругляк з глибокосланцю
-tile.stoneMoss.blackstone.name=Моховий чорнокам'яний кругляк
+tile.stoneMoss.stone.name=Замшілий кругляк
+tile.stoneMoss.deepslate.name=Замшілий кругляк з глибокосланцю
+tile.stoneMoss.blackstone.name=Замшілий чорнокам'яний кругляк
 
 tile.stonebricksmooth.stone.name=Кам'яна цегла
-tile.stonebricksmooth.stone.mossy.name=Мохова кам'яна цегла
+tile.stonebricksmooth.stone.mossy.name=Замшіла кам'яна цегла
 tile.stonebricksmooth.stone.cracked.name=Потріскана кам'яна цегла
 tile.stonebricksmooth.stone.chiseled.name=Різьблена кам'яна цегла
 
 tile.stonebricksmooth.deepslate.name=Цегла з глибокосланцю
-tile.stonebricksmooth.deepslate.mossy.name=Мохова цегла з глибокосланцю
+tile.stonebricksmooth.deepslate.mossy.name=Замшіла цегла з глибокосланцю
 tile.stonebricksmooth.deepslate.cracked.name=Потріскана цегла з глибокосланцю
 tile.stonebricksmooth.deepslate.chiseled.name=Різьблена цегла з глибокосланцю
 
 tile.stonebricksmooth.blackstone.name=Чорнокам'яна цегла
-tile.stonebricksmooth.blackstone.mossy.name=Мохова чорнокам'яна цегла
+tile.stonebricksmooth.blackstone.mossy.name=Замшіла чорнокам'яна цегла
 tile.stonebricksmooth.blackstone.cracked.name=Потріскана чорнокам'яна цегла
 tile.stonebricksmooth.blackstone.chiseled.name=Різьблена чорнокам'яна цегла
 
@@ -472,12 +559,12 @@ tile.cobblestoneSlab.deepslate.name=Плита з глибокосланцево
 tile.cobblestoneSlab.blackstone.name=Плита з чорнокам'яного кругляку
 
 tile.stoneBrickSlab.stone.name=Плита з кам'яної цегли
-tile.stoneBrickSlab.deepslate.name=Плита з цегли глибокосланцю
+tile.stoneBrickSlab.deepslate.name=Плита з цегли з глибокосланцю
 tile.stoneBrickSlab.blackstone.name=Плита з чорнокам'яної цегли
 
 tile.stoneSlab.stone.name=Плита з каменю
 tile.stoneSlab.deepslate.name=Плита з глибокосланцю
-tile.stoneSlab.blackstone.name=Плита з чорнокаменю
+tile.stoneSlab.blackstone.name=Плита з чорного каменю
 
 tile.sapling.oak.name=Старий саджанець дуба
 tile.sapling.spruce.name=Старий саджанець ялини
@@ -505,23 +592,24 @@ item.fcItemSeedsHemp.name=Насіння конопель
 item.fcItemHemp.name=Коноплі
 item.fcItemGear.name=Шестерня
 item.fcItemFlour.name=Борошно
-item.fcItemFibersHemp.name=Пенька
+item.fcItemFibersHemp.name=Конопляне волокно
 item.fcItemLeatherScoured.name=Очищена шкіра
 item.fcItemDonut.name=Пончик
 item.fcItemRope.name=Мотузка
 item.fcItemSlats.name=Старі планки
 item.fcItemDung.name=Гній
 item.fcItemWaterWheel.name=Водяне колесо
-item.fcItemBladeWindMill.name=Парус
+item.fcItemBladeWindMill.name=Вітрило
 item.fcItemWindMill.name=Вітряк
 item.fcItempFabric.name=Тканина
 item.fcItemGrate.name=Стара решітка
+item.btw:grate.name=Стара решітка
 item.fcItemWicker.name=Стара плетена панель
-item.fcItemLeatherTanned.name=Виділена шкіра
+item.fcItemLeatherTanned.name=Дублена шкіра
 item.fcItemStrap.name=Смуга шкіри
 item.fcItemBelt.name=Ремінь
 item.fcItemFoulFood.name=Зіпсована їжа
-item.fcItemBladeWood.name=Лопать
+item.fcItemBladeWood.name=Дерев'яна лопать
 item.fcItemGlue.name=Клей
 item.fcItemTallow.name=Жир
 item.fcItemHaft.name=Руків'я
@@ -531,21 +619,21 @@ item.fcItemShovelRefined.name=Лопата зі сталі душ
 item.fcItemHoeRefined.name=Мотика зі сталі душ
 item.fcItemAxeBattle.name=Бойова сокира зі сталі душ
 item.fcItemSwordRefined.name=Меч зі сталі душ
-item.fcItemNetherrackGround.name=Подрібнений пекельний камінь
+item.fcItemNetherrackGround.name=Подрібнений незеррак
 item.fcItemDustHellfire.name=Пил пекельного полум'я
-item.fcItemConcentratedHellfire.name=Концентрований вогонь пекла
-item.fcItemArmorPlate.name=Броньова пластина зі сталі душ
+item.fcItemConcentratedHellfire.name=Концентроване пекельне полум'я
+item.fcItemArmorPlate.name=Бронепластина зі сталі душ
 item.fcItemHelmetPlate.name=Шолом зі сталі душ
 item.fcItemChestplatePlate.name=Нагрудник зі сталі душ
-item.fcItemLeggingsPlate.name=Поножі зі сталі душ
+item.fcItemLeggingsPlate.name=Наголінники зі сталі душ
 item.fcItemBootsPlate.name=Черевики зі сталі душ
 item.fcItemBowComposite.name=Композитний лук
-item.fcItemArrowheadBroadhead.name=Бродхед
-item.fcItemArrowBroadhead.name=Стріла-бродхед
-item.fcItemDustCoal.name=Вугільний пил
+item.fcItemArrowheadBroadhead.name=Широкий наконечник стріли
+item.fcItemArrowBroadhead.name=Стріла з широким наконечником
+item.fcItemDustCoal.name=Жменя вугільного пилу
 item.fcItemPadding.name=Підкладка
-item.fcItemFilament.name=Нитка
-item.fcItemRedstoneEye.name=Око з червоного пилу
+item.fcItemFilament.name=Нитка розжарення
+item.fcItemRedstoneEye.name=Редстоунове око
 item.fcItemUrn.name=Урна
 item.fcItemUrnSoul.name=Урна душ
 item.fcItemEggPoached.name=Яйце пашот
@@ -557,7 +645,7 @@ item.fcItemGimpChest.name=Шкіряний жилет
 item.fcItemGimpLeggings.name=Шкіряні штани
 item.fcItemGimpBoots.name=Байкерські чоботи
 item.fcItemDynamite.name=Динаміт
-item.fcItemHarnessBreeding.name=Племінна збруя
+item.fcItemHarnessBreeding.name=Збруя для розведення
 item.fcItemDustSoul.name=Пил душ
 item.fcItemMattock.name=Кирколопата
 item.fcItemHatchetRefined.name=Сокира зі сталі душ
@@ -566,23 +654,23 @@ item.fcItemBrickNether.name=Пекельна цегла
 item.fcItemTuningFork.name=Камертон
 item.fcItemScrollArcane.name=Чарівний сувій
 item.fcItemCandle.name=Свічка
-item.fcItemSporesNetherGroth.name=Спори пекельної желви
+item.fcItemSporesNetherGroth.name=Спори пекельного наросту
 item.fcItemMould.name=Ливарна форма
 item.fcItemCanvas.name=Полотно
 item.fcItemKibble.name=Корм для собак
 item.fcItemEggRaw.name=Сире яйце
 item.fcItemEggFried.name=Яєчня
-item.fcItemScrew.name=Гвинт
+item.fcItemScrew.name=Шнек
 item.fcItemArrowRotten.name=Гнила стріла
 item.fcItemOcularOfEnder.name=Окуляр Енду
 item.fcItemEnderSpectacles.name=Окуляри Енду
 item.fcItemStake.name=Кілок
-item.fcItemBrimstone.name=Сірчаний камінь
+item.fcItemBrimstone.name=Сірка
 item.fcItemNitre.name=Селітра
-item.fcItemElement.name=Стихія
+item.fcItemElement.name=Нагрівальний елемент
 item.fcItemFuse.name=Гніт
-item.fcItemBlastingOil.name=Нітрогліцерин
-item.fcItemWindMillVertical.name=Вітряк
+item.fcItemBlastingOil.name=Вибухова олія
+item.fcItemWindMillVertical.name=Вертикальний вітряк
 item.fcItemPotatoBoiled.name=Варена картопля
 item.fcItemMuttonRaw.name=Сира баранина
 item.fcItemMuttonCooked.name=Смажена баранина
@@ -593,7 +681,7 @@ item.fcItemSteakAndPotatoes.name=Стейк з картоплею
 item.fcItemHamAndEggs.name=Яєчня з шинкою
 item.fcItemDinnerSteak.name=Вечеря зі стейком
 item.fcItemDinnerPork.name=Вечеря зі свининою
-item.fcItemDinnerWolf.name=Вечеря з вовчатини
+item.fcItemDinnerWolf.name=Вечеря з вовчатиною
 item.fcItemKebabRaw.name=Сирий кебаб
 item.fcItemKebabCooked.name=Смажений кебаб
 item.fcItemSoupChicken.name=Курячий суп
@@ -609,33 +697,33 @@ item.fcItemMushroomOmletRaw.name=Сирий грибний омлет
 item.fcItemMushroomOmletCooked.name=Смажений грибний омлет
 item.fcItemEggScrambledRaw.name=Сирий омлет
 item.fcItemEggScrambledCooked.name=Смажений омлет
-item.fcItemCreeperOysters.name=Ракушки кріпера
-item.fcItemWoolHelm.name=Вовняна шапочка
+item.fcItemCreeperOysters.name=Устриці кріпера
+item.fcItemWoolHelm.name=Вовняна шапка
 item.fcItemWoolChest.name=Вовняний жакет
 item.fcItemWoolLeggings.name=Вовняні штани
-item.fcItemWoolBoots.name=Вовняні шкарпетки
-item.fcItemPaddedHelm.name=Шолом з підкладки
-item.fcItemPaddedChest.name=Куртка з підкладки
-item.fcItemPaddedLeggings.name=Штани з підкладки
-item.fcItemPaddedBoots.name=Черевики з підкладки
-item.fcItemTannedHelm.name=Шолом з виділеної шкіри
-item.fcItemTannedChest.name=Куртка з виділеної шкіри
-item.fcItemTannedLeggings.name=Штани з виділеної шкіри
-item.fcItemTannedBoots.name=Черевики з виділеної шкіри
-item.fcItemIngotDiamond.name=Алмазний злиток
-item.fcItemLeatherCut.name=Розрізана шкіра
-item.fcItemLeatherTannedCut.name=Виділена розрізана шкіра
-item.fcItemLeatherScouredCut.name=Очищена розрізана шкіра
-item.fcItemFishingRodBaited.name=Вудка з наживкою
+item.fcItemWoolBoots.name=Вовняні чобітки
+item.fcItemPaddedHelm.name=М'яка шапка
+item.fcItemPaddedChest.name=М'яка куртка
+item.fcItemPaddedLeggings.name=М'які штани
+item.fcItemPaddedBoots.name=М'які черевики
+item.fcItemTannedHelm.name=Шапка з дубленої шкіри
+item.fcItemTannedChest.name=Куртка з дубленої шкіри
+item.fcItemTannedLeggings.name=Штани з дубленої шкіри
+item.fcItemTannedBoots.name=Черевики з дубленої шкіри
+item.fcItemIngotDiamond.name=Діамантовий злиток
+item.fcItemLeatherCut.name=Розкроєна шкіра
+item.fcItemLeatherTannedCut.name=Розкроєна дублена шкіра
+item.fcItemLeatherScouredCut.name=Розкроєна очищена шкіра
+item.fcItemFishingRodBaited.name=Вудка з принадою
 item.fcItemPileDirt.name=Жменя землі
 item.fcItemPileSand.name=Жменя піску
 item.fcItemPileGravel.name=Жменя гравію
 item.fcItemBatWing.name=Крило кажана
 item.fcItemDungGolden.name=Золотий гній
 item.fcItemPileSoulSand.name=Жменя піску душ
-item.fcItemPileEmerald.name=Купка смарагдового пилу
-item.fcItemPileDiamond.name=Купка діамантового пилу
-item.fcItemRedstoneLatch.name=Засувка з червоного пилу
+item.fcItemPileEmerald.name=Жменя смарагдового пилу
+item.fcItemPileDiamond.name=Жменя діамантового пилу
+item.fcItemRedstoneLatch.name=Редстоунова засувка
 item.fcItemNuggetSteel.name=Самородок сталі душ
 item.fcItemWool.name=Вовна
 item.fcItemCocoaBeans.name=Какао-боби
@@ -651,30 +739,31 @@ item.fcItemBeastLiverRaw.name=Печінка звіра
 item.fcItemBeastLiverCooked.name=Смажена печінка
 item.fcItemAncientProphecy.name=Уривок пророцтва
 item.fcItemStumpRemover.name=Викорчовувач пнів
-item.fcItemChiselWood.name=Кілок
+item.fcItemChiselWood.name=Загострена палиця
 
 item.fcItemStone.stone.name=Уламок каменю
 item.fcItemStone.deepslate.name=Уламок глибокосланцю
 item.fcItemStone.blackstone.name=Уламок чорного каменю
+item.fcItemWhiteStone.name=Уламок білого каменю
 
-item.fcItemChiselStone.name=Різець
+item.fcItemChiselStone.name=Гострий камінь
 item.fcItemClub.name=Дерев'яна дубина
-item.fcItemFireStarterSticks.name=Ручне свердло
+item.fcItemFireStarterSticks.name=Вогневий плуг
 item.fcItemFireStarterBow.name=Лучкове свердло
 item.fcItemChunkIronOre.name=Шматок залізної руди
-item.fcItemPileIronOre.name=Залізний пил
+item.fcItemPileIronOre.name=Купка залізної руди
 item.fcItemChiselIron.name=Залізне зубило
 item.fcItemChunkGoldOre.name=Шматок золотої руди
-item.fcItemPileGoldOre.name=Золотий пил
+item.fcItemPileGoldOre.name=Купка золотої руди
 item.fcItemWickerPiece.name=Плетінка
 item.fcItemKnittingNeedles.name=В'язальні спиці
 item.fcItemKnitting.name=В'язання
 item.fcItemWoolKnit.name=Вовняна тканина
 item.fcItemClubBone.name=Кістяна дубина
-item.fcItemMeatCured.name=В'ялене м'ясо
-item.fcItemMetalFragment.name=Металобрухт
+item.fcItemMeatCured.name=Засолене м'ясо
+item.fcItemMetalFragment.name=Уламок металу
 item.fcItemPileClay.name=Жменя глини
-item.fcItemMeatBurned.name=Спалене м'ясо
+item.fcItemMeatBurned.name=Згоріле м'ясо
 item.fcItemChickenFeed.name=Корм для курей
 item.fcItemFishHookBone.name=Кістяний гачок
 item.fcItemCarvingBone.name=Заготовка гачка
@@ -682,31 +771,32 @@ item.fcItemCarvingBone.name=Заготовка гачка
 item.fcItemBrickStone.stone.name=Кам'яна цегла
 item.fcItemBrickStone.deepslate.name=Цегла з глибокосланцю
 item.fcItemBrickStone.blackstone.name=Чорнокам'яна цегла
+item.fcItemBrickWhiteStone.name=Цеглина з білого каменю
 
 item.fcItemWickerWeaving.name=Плетіння
 item.fcItemWheat.name=Пшениця
 item.fcItemWheatSeeds.name=Насіння пшениці
 item.fcItemBreadDough.name=Хлібне тісто
 item.fcItemStraw.name=Солома
-item.fcItemBrickUnfired.name=Сира цегла
-item.fcItemBrickCrudeUnfired.name=Волога сира цегла
-item.fcItemBrickNetherUnfired.name=Сира пекельна цегла
-item.fcItemChiselDiamond.name=Алмазне зубило
-item.fcItemShearsDiamond.name=Алмазні ножиці
+item.fcItemBrickUnfired.name=Волога цегла
+item.fcItemBrickCrudeUnfired.name=Волога примітивна цегла
+item.fcItemBrickNetherUnfired.name=Волога пекельна цегла
+item.fcItemChiselDiamond.name=Діамантове зубило
+item.fcItemShearsDiamond.name=Діамантові ножиці
 item.fcItemReedRoots.name=Коріння цукрової тростини
 item.fcItemCarrot.name=Морква
 item.fcItemCarrotSeeds.name=Насіння моркви
-item.fcItemDiamondPlate.name=Алмазна броньова пластина
+item.fcItemDiamondPlate.name=Діамантова бронепластина
 item.fcItemMelonMashed.name=Кавунове пюре
 item.fcItemBedroll.name=Спальний мішок
 item.fcItemCorpseEye.name=Око мерця
 item.fcItemTangledWeb.name=Сплутана павутина
 item.fcItemWebUntangling.name=Розплутування павутини
-item.fcItemSinew.name=Жила
-item.fcItemSinewExtractingBeef.name=Витягування жили
-item.fcItemSinewExtractingWolf.name=Витягування жили
-item.fcItemRawCheval.name=Сира кеваль
-item.fcItemCookedCheval.name=Смажена кеваль
+item.fcItemSinew.name=Сухожилля
+item.fcItemSinewExtractingBeef.name=Видобування сухожилля
+item.fcItemSinewExtractingWolf.name=Видобування сухожилля
+item.fcItemRawCheval.name=Сира конина
+item.fcItemCookedCheval.name=Смажена конина
 
 # BTW Complex Items
 
@@ -722,12 +812,12 @@ item.fcItemBark.bloodwood.name=Кривава кора
 item.cauldron.name=Цистерна
 item.mushroomStew.name=Грибний крем-суп
 item.enchantedBook.name=Стародавній манускрипт
-item.fireworks.name=Вогняний феєрверк (вологий)
+item.fireworks.name=Вологий феєрверк
 item.stick.name=Стрижень
 item.fermentedSpiderEye.name=Отруйний мішок
 item.dyePowder.brown.name=Какао-порошок
 item.skull.wither.name=Рунічний череп
-item.skull.infused.name=Інфузований череп
+item.skull.infused.name=Насичений череп
 item.wheat.name=Стара пшениця
 item.seeds.name=Старе насіння
 item.carrots.name=Стара морква
@@ -771,22 +861,22 @@ woolSlab.magenta.name=Пурпурова вовняна плита
 woolSlab.orange.name=Помаранчева вовняна плита
 woolSlab.white.name=Біла вовняна плита
 
-woolKnit.black.name=Чорна в'язка
-woolKnit.red.name=Червона в'язка
-woolKnit.green.name=Зелена в'язка
-woolKnit.brown.name=Коричнева в'язка
-woolKnit.blue.name=Синя в'язка
-woolKnit.purple.name=Фіолетова в'язка
-woolKnit.cyan.name=Бірюзова в'язка
-woolKnit.lightGray.name=Світло-сіра в'язка
-woolKnit.gray.name=Сіра в'язка
-woolKnit.pink.name=Рожева в'язка
-woolKnit.lime.name=Лаймова в'язка
-woolKnit.yellow.name=Жовта в'язка
-woolKnit.lightBlue.name=Світло-блакитна в'язка
-woolKnit.magenta.name=Пурпурова в'язка
-woolKnit.orange.name=Помаранчева в'язка
-woolKnit.white.name=Біла в'язка
+woolKnit.black.name=Чорна вовняна тканина
+woolKnit.red.name=Червона вовняна тканина
+woolKnit.green.name=Зелена вовняна тканина
+woolKnit.brown.name=Коричнева вовняна тканина
+woolKnit.blue.name=Синя вовняна тканина
+woolKnit.purple.name=Фіолетова вовняна тканина
+woolKnit.cyan.name=Бірюзова вовняна тканина
+woolKnit.lightGray.name=Світло-сіра вовняна тканина
+woolKnit.gray.name=Сіра вовняна тканина
+woolKnit.pink.name=Рожева вовняна тканина
+woolKnit.lime.name=Лаймова вовняна тканина
+woolKnit.yellow.name=Жовта вовняна тканина
+woolKnit.lightBlue.name=Світло-блакитна вовняна тканина
+woolKnit.magenta.name=Пурпурова вовняна тканина
+woolKnit.orange.name=Помаранчева вовняна тканина
+woolKnit.white.name=Біла вовняна тканина
 
 candle.black.name=Чорна свічка
 candle.red.name=Червона свічка
@@ -800,9 +890,9 @@ candle.gray.name=Сіра свічка
 candle.pink.name=Рожева свічка
 candle.lime.name=Лаймова свічка
 candle.yellow.name=Жовта свічка
-candle.lightBlue.name=Блакитна свічка
-candle.magenta.name=Пурпурна свічка
-candle.orange.name=Оранжева свічка
+candle.lightBlue.name=Світло-блакитна свічка
+candle.magenta.name=Пурпурова свічка
+candle.orange.name=Помаранчева свічка
 candle.white.name=Біла свічка
 
 vase.black.name=Чорна ваза
@@ -826,7 +916,7 @@ vase.white.name=Біла ваза
 
 potion.fcFortune=Удача
 potion.fcLooting=Здобич
-potion.fcTrueSight=Істинний зір
+potion.fcTrueSight=Справжній зір
 potion.hunger=Харчове отруєння
 
 # Container
@@ -838,7 +928,7 @@ container.fcMillStone=Жорно
 # Entities
 
 entity.fcDireWolf.name=Звір
-entity.fcJungleSpider.name=Джунглевий павук
+entity.fcJungleSpider.name=Тропічний павук
 entity.WitherSkeleton.name=Візер-скелет
 entity.addonVillagerFarmer.name=Фермер
 entity.addonVillagerBlacksmith.name=Коваль
@@ -848,41 +938,42 @@ entity.addonVillagerPriest.name=Священник
 
 # KeyBindings
 
-key.special=Альтернативне використанн
+key.special=Альтернативне використання
+key.achievements=Досягнення
 
 # Chat Messages
 
 message.warning=[УВАГА]: %1$s
-item.fcItemWaterWheel.placementObstructed=Щось заважає встановити водяне колесо - можливо, ви самі
+item.fcItemWaterWheel.placementObstructed=Щось заважає встановити водяне колесо — можливо, ви самі.
 item.fcItemWaterWheel.notEnoughRoom=Недостатньо місця для водяного колеса
-message.windMill.placementObstructed=Щось заважає встановити вітряк - можливо, ви самі
+message.windMill.placementObstructed=Щось заважає встановити вітряк — можливо, ви самі.
 message.windMill.notEnoughRoom=Недостатньо місця для вітряка (ці штуки ВЕЛИЧЕЗНІ!)
-item.fcItemWindMillVertical.tooFewAxles=Недостатньо вертикальних валів для встановлення вітряка
+item.fcItemWindMillVertical.tooFewAxles=Замало вертикальних валів для встановлення вертикального вітряка
 tile.beacon.playerBound=Ви прив'язалися до цього маяка
-tile.beacon.invalid=Некоректне місце відродження
+tile.beacon.invalid=Непридатне місце відродження
 tile.beacon.notPresent=Ваш маяк зник
 tile.beacon.tooFar=Ваш маяк надто далеко
-tile.beacon.obstructed=Доступ до вашого маяка ускладнений
-tile.beacon.wrongDimension=Маяк, до якого ви були прив'язані, знаходився в іншому вимірі
+tile.beacon.obstructed=Місце відродження біля маяка заблоковано
+tile.beacon.wrongDimension=Маяк, до якого ви були прив'язані, перебував в іншому вимірі
 tile.beacon.unbound=Зв'язок із вашим маяком розірвано
 tile.beacon.unknown=Невідома помилка під час відродження
 tile.bed.sleepImpossible=Ви надто стривожені, щоб відпочивати
 tile.fcBlockHandCrank.playerExhausted=Ви надто виснажені для ручної праці
 item.enchantedBook.languageUnfamiliar=Мова цього тексту вам незнайома
-message.death.newSpawn=Тебе розкидало вітром...
-message.death.newSpawnNearPlayers=Тебе розкидало вітром, але поруч ніби хтось є...
+message.death.newSpawn=Вас віднесло вітром...
+message.death.newSpawnNearPlayers=Вас віднесло вітром, але, здається, поруч хтось є...
 message.death.oldSpawn=Це місце вам знайоме...
-message.worldSpawn.failed=Не вдалося створити коректну точку спавну світу. Створіть новий світ з іншим сі́дом або продовжуйте на власний ризик.
+message.worldSpawn.failed=Не вдалося створити придатну точку відродження. Створіть світ з іншим зерном генерації або продовжуйте на власний ризик.
 chat.type.local=[Локальний] <%s> %s
 chat.type.global=[Глобальний] <%s> %s
 
 # Death Messages
 
-death.attack.fcSaw=%1$s пошматований пилкою
-death.attack.fcChoppingBlock=%1$s покладений на плаху
-death.attack.fcGroth=%1$s став єдиним цілим із жовною
-death.attack.fcGrothSpores=Імунітет %1$s не впорався зі спорами жовни
-death.attack.fcMelon=%1$s розчавлений кавуном
+death.attack.fcSaw=%1$s спочиває по частинах
+death.attack.fcChoppingBlock=%1$s опинився на пласі
+death.attack.fcGroth=%1$s злився з пекельним наростом
+death.attack.fcGrothSpores=%1$s став жертвою пекельного наросту
+death.attack.fcMelon=%1$s задихнувся під кавунами
 death.attack.fcPumpkin=%1$s надто буквально сприйняв пропозицію вдягнути гарбуз на голову
 death.attack.fcGloom=%1$s поглинутий темрявою
 
@@ -909,14 +1000,14 @@ status.health.dying=При смерті
 status.fat.plump=Повнуватий
 status.fat.chubby=Пухкенький
 status.fat.fat=Товстий
-status.fat.obese=Ожирівший
+status.fat.obese=Огрядний
 
 # Commands
 
 commands.difficulty.usage=/difficulty [рівень складності]
 commands.difficulty.unknown=Невідомий рівень складності
-commands.difficulty.current=Поточний рівень складності - 
-commands.difficulty.set=Встановлено рівень складності - 
+commands.difficulty.current=Поточний рівень складності: 
+commands.difficulty.set=Установлено рівень складності: 
 
 commands.global.usage=/g або /global <ваше повідомлення ...>
 
@@ -927,62 +1018,546 @@ command.time.currentWorldTime=Поточний час у світі
 command.time.totalWorldTime=Загальний час у світі
 
 commands.setworldspawn.usage=/setworldspawn АБО /setworldspawn <x> <y> <z>
-commands.setworldspawn.success=Встановлено точку спавну світу на (%d, %d, %d)
+commands.setworldspawn.success=Установлено точку відродження світу: (%d, %d, %d)
 
 # Menu strings
 
 selectWorld.difficulty=Рівень складності
 selectWorld.gameMode=Режим:
 selectWorld.gameMode.survival=Хардкорне виживання
-selectWorld.gameMode.survival.line1=Відроджуйся у випадковому місці
-selectWorld.gameMode.survival.line2=після смерті. Отримай компас
-selectWorld.gameMode.survival.line3=щоб знайти шлях до спавну.
-selectWorld.gameMode.creative=Творчий
-selectWorld.gameMode.creative.line1=Необмежені ресурси, вільний політ
-selectWorld.gameMode.creative.line2=та руйнування блоків
+selectWorld.gameMode.survival.line1=Відродження у випадковому місці
+selectWorld.gameMode.survival.line2=після смерті. Знайдіть компас,
+selectWorld.gameMode.survival.line3=щоб повернутися до початкової точки.
+selectWorld.gameMode.creative.line1=Необмежені ресурси, вільний
+selectWorld.gameMode.creative.line2=політ і руйнування блоків
 selectWorld.gameMode.creative.line3=миттєво.
 selectWorld.gameMode.survivalClassic=Виживання
-selectWorld.gameMode.survivalClassic.line1=Стандартне ванільне виживання.
-selectWorld.gameMode.survivalClassic.line2=Відродження на точці спавну світу
-selectWorld.gameMode.survivalClassic.line3=після смерті.
+selectWorld.gameMode.survivalClassic.line1=Звичайне виживання.
+selectWorld.gameMode.survivalClassic.line2=Відродження в початковій точці
+selectWorld.gameMode.survivalClassic.line3=світу після смерті.
 
-deathScreen.respawnRandomly=Відродитися в випадковому місці
+deathScreen.respawnRandomly=Відродитися у випадковому місці
 deathScreen.respawnNearby=Відродитися неподалік
 
 options.lock_difficulty=Заблокувати складність світу
 options.lock_difficulty.warning=Ви впевнені, що хочете заблокувати складність цього світу? Після цього ви більше ніколи не зможете її змінити.
 
-options.borderlessFullscreen=Віконний без рамки
+options.borderlessFullscreen=Повноекранне вікно без рамки
 
-difficulty.btw.standard.name=Стандарт
+difficulty.btw.standard.name=Стандартна
 difficulty.btw.standard.description=Стандартний ігровий досвід.
 difficulty.btw.standard.description2=Рекомендовано тим, хто шукає
 difficulty.btw.standard.description3=помірний рівень складності.
 
-difficulty.btw.relaxed.name=Розслаблений
-difficulty.btw.relaxed.description=Більш розслаблений ігровий досвід.
+difficulty.btw.relaxed.name=Полегшена
+difficulty.btw.relaxed.description=Спокійніший ігровий досвід.
 difficulty.btw.relaxed.description2=Рекомендовано тим, хто шукає
 difficulty.btw.relaxed.description3=спокійніше виживання.
 
-difficulty.btw.hostile.name=Ворожий
+difficulty.btw.hostile.name=Ворожа
 difficulty.btw.hostile.description=Значно складніший ігровий досвід.
 difficulty.btw.hostile.description2=Рекомендовано тим, хто шукає
 difficulty.btw.hostile.description3=найвищий рівень випробування.
 
-difficulty.btw.hostile_restricted.name=Ворожий
+difficulty.btw.hostile_restricted.name=Ворожа
 
-difficulty.btw.classic.name=Класичний
-difficulty.btw.classic.description=Олдскульний досвід BTW.
-difficulty.btw.classic.description2=Повертає BTW до його технічних витоків.
-difficulty.btw.classic.description3=Забезпечує мінімальний виклик для виживання.
+difficulty.btw.classic.name=Класична
+difficulty.btw.classic.description=Класичний досвід BTW.
+difficulty.btw.classic.description2=Повернення до технічних витоків BTW.
+difficulty.btw.classic.description3=Мінімальні труднощі виживання.
 
 # Attributes
 
 attribute.name.generic.armor=Броня
 attribute.name.generic.armorWeight=Вага броні
-attribute.name.generic.hungerCost=Витрати голоду
+attribute.name.generic.hungerCost=Витрати ситості
 
 attribute.name.generic.hungerCost.tiny=Мінімальні
 attribute.name.generic.hungerCost.small=Невеликі
 attribute.name.generic.hungerCost.medium=Середні
 attribute.name.generic.hungerCost.large=Великі
+
+# Achievements
+
+achievementtab.getting_started=Перші кроки
+achievementtab.iron_age=Залізна доба
+achievementtab.automation=Автоматизація
+achievementtab.end_game=Завершення гри
+achievementtab.extras=Додаткове
+
+achievement.btw.question_mark=Приховане досягнення
+achievement.btw.question_mark.desc=Умови отримання цього досягнення залишаються таємницею
+
+achievement.btw.find_reeds=Цукровий приплив
+achievement.btw.find_reeds.desc=Знайдіть цукрову тростину на болоті або в джунглях
+
+achievement.btw.craft_wicker=Не вплітайте мене в це
+achievement.btw.craft_wicker.desc=Сплетіть цукрову тростину, щоб отримати плетінку
+
+achievement.btw.craft_basket=Час на пікнік!
+achievement.btw.craft_basket.desc=Зробіть кошик із плетінки
+
+achievement.btw.find_bones=Кістки кинуті
+achievement.btw.find_bones.desc=Знайдіть кілька кісток
+
+achievement.btw.craft_bone_club=Дубина — наша сила!
+achievement.btw.craft_bone_club.desc=Один плюс один дорівнює БАХ!
+
+achievement.btw.killed_skeleton_with_club=То був мій друг!
+achievement.btw.killed_skeleton_with_club.desc=Убийте скелета кістяною дубиною
+
+achievement.btw.craft_bone_hook=Капітан Гак
+achievement.btw.craft_bone_hook.desc=Розламайте кістку
+
+achievement.btw.bait_fishing_rod=Рибна справа
+achievement.btw.bait_fishing_rod.desc=Миттєво насадіть принаду на вудку, скориставшись вудкою, коли принада є на панелі швидкого доступу
+
+achievement.btw.find_shaft=Оце так підстава!
+achievement.btw.find_shaft.desc=Просто продовжуйте бити по дереву!
+
+achievement.btw.craft_wooden_club=Моя перша зброя
+achievement.btw.craft_wooden_club.desc=Отримайте дерев'яну дубину
+
+achievement.btw.craft_fire_plough=Тріть міцно, тріть вправно
+achievement.btw.craft_fire_plough.desc=Отримайте вогневий плуг, щоб розпалювати вогонь
+
+achievement.btw.craft_campfire=Час на шашлики
+achievement.btw.craft_campfire.desc=Отримайте багаття для приготування м'яса
+
+achievement.btw.craft_pointy_stick=Не виколіть собі очі!
+achievement.btw.craft_pointy_stick.desc=Загостріть стрижень
+
+achievement.btw.cook_meat=Що готуємо, доку?
+achievement.btw.cook_meat.desc=Посмажте м'ясо на багатті або в печі
+
+achievement.btw.craft_knitting_needles=Режим бабусі відкрито
+achievement.btw.craft_knitting_needles.desc=Зробіть в'язальні спиці із загострених палиць
+
+achievement.btw.craft_wool_knit=М'яко й тепло
+achievement.btw.craft_wool_knit.desc=Пустіть в'язальні спиці в діло!
+
+achievement.btw.equip_wool_armor=Геть від холоду
+achievement.btw.equip_wool_armor.desc=Одягніть щось із вовняної тканини
+
+achievement.btw.craft_sharp_stone=Загостріть камінь
+achievement.btw.craft_sharp_stone.desc=Отримайте гострий камінь
+
+achievement.btw.find_string=Липка ситуація
+achievement.btw.find_string.desc=Добудьте нитку з павука
+
+achievement.btw.place_tool=Вставляй!
+achievement.btw.place_tool.desc=Вставте знаряддя у придатний блок для зберігання, натиснувши Ctrl і праву кнопку миші
+
+achievement.btw.craft_bedroll=На добраніч!
+achievement.btw.craft_bedroll.desc=Отримайте спальний мішок, щоб скоротати ніч
+
+achievement.btw.craft_stone_shovel=Щодня копаю
+achievement.btw.craft_stone_shovel.desc=Отримайте кам'яну лопату
+
+achievement.btw.craft_wet_bricks=Ліпимо майбутнє
+achievement.btw.craft_wet_bricks.desc=Зліпіть із грудки глини примітивну глиняну цеглу
+
+achievement.btw.craft_stone_axe=Сокирне питання
+achievement.btw.craft_stone_axe.desc=Отримайте кам'яну сокиру
+
+achievement.btw.craft_bow_drill=Сержант Свердло
+achievement.btw.craft_bow_drill.desc=Отримайте лучкове свердло, щоб швидше розпалювати вогонь
+
+achievement.btw.craft_bark_box=Мисліть у межах коробки
+achievement.btw.craft_bark_box.desc=Отримайте коробку з кори для зберігання цінностей
+
+achievement.btw.craft_stone_hoe=Роботи непочатий край
+achievement.btw.craft_stone_hoe.desc=Створіть кам'яну мотику, щоб розпочати свій шлях у землеробстві
+
+achievement.btw.find_logs=Досить бити кулаками
+achievement.btw.find_logs.desc=Зрубайте дерево сокирою
+
+achievement.btw.dry_bricks=Глиняне печиво із сонця
+achievement.btw.dry_bricks.desc=Зліпіть із глини цеглу й залиште її сохнути на сонці
+
+achievement.btw.craft_oven=Прямісінько з печі
+achievement.btw.craft_oven.desc=Збудуйте цегляну піч із цегляних плит
+
+achievement.btw.mine_iron_ore=Шматочок заліза
+achievement.btw.mine_iron_ore.desc=Отримайте шматок залізної руди
+
+achievement.btw.smelt_iron=І це все?
+achievement.btw.smelt_iron.desc=Переплавте шматок залізної руди
+
+achievement.btw.craft_iron_chisel=Моє перше залізне знаряддя
+achievement.btw.craft_iron_chisel.desc=Отримайте залізне зубило
+
+achievement.btw.make_work_stump=Пень високих стандартів
+achievement.btw.make_work_stump.desc=Зробіть пень-верстак, обробивши пень залізним зубилом
+
+achievement.btw.find_stone_brick=Квадратна справа
+achievement.btw.find_stone_brick.desc=Виріжте камінь залізним зубилом
+
+achievement.btw.craft_stone_pickaxe=Час копати
+achievement.btw.craft_stone_pickaxe.desc=Отримайте кам'яне кайло
+
+achievement.btw.craft_iron_ingot=Серйозне оснащення
+achievement.btw.craft_iron_ingot.desc=Отримайте залізний злиток
+
+achievement.btw.mine_diamond_ore=Діаманти!
+achievement.btw.mine_diamond_ore.desc=Добудьте кілька діамантів
+
+achievement.btw.mine_redstone_ore=Іскрить!
+achievement.btw.mine_redstone_ore.desc=Добудьте редстоун
+
+achievement.btw.power_the_cake=Знаєте, що хочете цього
+achievement.btw.power_the_cake.desc=Подайте живлення на торт
+
+achievement.btw.craft_compass=Повернення
+achievement.btw.craft_compass.desc=Отримайте компас, щоб знайти початкову точку відродження
+
+#Iron Age Tab
+
+achievement.btw.iron_age=Залізна доба
+achievement.btw.iron_age.desc=Отримайте залізний злиток
+
+achievement.btw.equip_iron_armor=До бою готові
+achievement.btw.equip_iron_armor.desc=Захистіть себе частиною залізної броні
+
+achievement.btw.craft_iron_pickaxe=Залізний аргумент
+achievement.btw.craft_iron_pickaxe.desc=Отримайте залізне кайло
+
+achievement.btw.craft_iron_axe=Столяр-початківець
+achievement.btw.craft_iron_axe.desc=Зробіть сокиру із заліза та стрижнів
+
+achievement.btw.craft_iron_hoe=Час орати
+achievement.btw.craft_iron_hoe.desc=Отримайте залізну мотику
+
+achievement.btw.craft_iron_shears=Чик-чик!
+achievement.btw.craft_iron_shears.desc=Отримайте залізні ножиці. Вони чудово стрижуть коноплі й... іншу зелень
+
+achievement.btw.find_hemp_seeds=Насіннєве місце
+achievement.btw.find_hemp_seeds.desc=Знайдіть насіння конопель, обробляючи траву мотикою
+
+achievement.btw.harvest_hemp=На шлях промисловості
+achievement.btw.harvest_hemp.desc=Зберіть верхню частину рослини конопель
+
+achievement.btw.craft_planks=Дякую за дошки
+achievement.btw.craft_planks.desc=Отримайте дошки
+
+achievement.btw.craft_hamper=Кошик побільше
+achievement.btw.craft_hamper.desc=Отримайте великий кошик
+
+achievement.btw.craft_gear=Набираємо обертів
+achievement.btw.craft_gear.desc=Отримайте шестерню
+
+achievement.btw.craft_millstone=Мелемо без упину
+achievement.btw.craft_millstone.desc=Отримайте жорно
+
+achievement.btw.craft_hand_crank=Крута справа
+achievement.btw.craft_hand_crank.desc=Отримайте ручний привод
+
+achievement.btw.grind_hemp_fibers=Багато клітковини
+achievement.btw.grind_hemp_fibers.desc=Перемеліть коноплі в жорні
+
+achievement.btw.craft_sail=Навздогін за вітром
+achievement.btw.craft_sail.desc=Зробіть вітрило з тканини
+
+achievement.btw.craft_windmill=Голова йде обертом
+achievement.btw.craft_windmill.desc=Отримайте вітряк
+
+achievement.btw.boat_with_sail=Відкрите море
+achievement.btw.boat_with_sail.desc=Скористайтеся вітрилом, щоб швидше пливти в човні
+
+achievement.btw.craft_cauldron=Не зважайте на кістки в супі
+achievement.btw.craft_cauldron.desc=Отримайте казан
+
+achievement.btw.find_dung=Фу!
+achievement.btw.find_dung.desc=Знайдіть шматок вовчого гною
+
+achievement.btw.craft_tanned_leather=Літня засмага
+achievement.btw.craft_tanned_leather.desc=Зробіть шматок дубленої шкіри
+
+achievement.btw.craft_saw=Майстер столярства
+achievement.btw.craft_saw.desc=Отримайте пилку
+
+achievement.btw.craft_chest=Оце так простір!
+achievement.btw.craft_chest.desc=Отримайте скриню
+
+achievement.btw.find_creeper_oysters=Оці горішки!
+achievement.btw.find_creeper_oysters.desc=Відріжте устрицю у кріпера
+
+achievement.btw.find_diamonds=Діаманти!
+achievement.btw.find_diamonds.desc=Добудьте кілька діамантів
+
+achievement.btw.craft_diamond_ingot=Блискуче!
+achievement.btw.craft_diamond_ingot.desc=Отримайте діамантовий злиток
+
+achievement.btw.listen_to_music=Час влаштувати пекло
+achievement.btw.listen_to_music.desc=Прослухайте музичну платівку
+
+achievement.btw.craft_diamond_pick=Копаємо глибше
+achievement.btw.craft_diamond_pick.desc=Отримайте діамантове кайло
+
+achievement.btw.equip_diamond_armor=Укрийте мене діамантами
+achievement.btw.equip_diamond_armor.desc=Одягніть частину діамантової броні
+
+achievement.btw.find_obsidian=Випробування крижаним відром
+achievement.btw.find_obsidian.desc=Отримайте блок обсидіану
+
+achievement.btw.enter_nether=Треба спуститися глибше
+achievement.btw.enter_nether.desc=Вирушайте до Незеру
+
+achievement.btw.craft_hopper=Усе стікається сюди
+achievement.btw.craft_hopper.desc=Отримайте лійку
+
+achievement.btw.make_hellfire_dust=Душі на вільному вигулі
+achievement.btw.make_hellfire_dust.desc=Відфільтруйте подрібнений незеррак, отримавши пил пекельного полум'я
+
+achievement.btw.find_blaze_rod=Просто у вогонь
+achievement.btw.find_blaze_rod.desc=Заберіть стрижень в іфрита
+
+achievement.btw.locate_fortress_with_pile=Шепіт фортеці
+achievement.btw.locate_fortress_with_pile.desc=Скористайтеся жменею піску душ, щоб знайти найближчу фортецю в Незері
+
+achievement.btw.locate_fortress_bounds_with_pile=Випалені володіння
+achievement.btw.locate_fortress_bounds_with_pile.desc=Скористайтеся жменею піску душ, щоб побачити зону появи істот у фортеці
+
+achievement.btw.use_emerald_pile=Торговельний шлях
+achievement.btw.use_emerald_pile.desc=Скористайтеся жменею смарагдового пилу, щоб знайти найближчі села у Верхньому світі
+
+achievement.btw.use_diamond_pile=Стежка до скарбів
+achievement.btw.use_diamond_pile.desc=Скористайтеся жменею діамантового пилу, щоб знайти храми й відьомські хатини у Верхньому світі
+
+achievement.btw.craft_nether_coal=Кращі смолоскипи
+achievement.btw.craft_nether_coal.desc=Отримайте пекельне вугілля
+
+achievement.btw.craft_hibachi=Вогонь на вимогу
+achievement.btw.craft_hibachi.desc=Отримайте хібачі
+
+achievement.btw.craft_turntable=Запаморочення
+achievement.btw.craft_turntable.desc=Отримайте поворотний стіл
+
+achievement.btw.craft_bellows=Мене аж здуває
+achievement.btw.craft_bellows.desc=Отримайте міхи
+
+achievement.btw.stoke_fire=Роздмухуємо полум'я
+achievement.btw.stoke_fire.desc=Скористайтеся міхами та хібачі, щоб роздмухати вогонь
+
+achievement.btw.spin_pottery=Талант гончара
+achievement.btw.spin_pottery.desc=Зробіть виріб із глини на поворотному столі
+
+achievement.btw.craft_crucible=Час на перероблення!
+achievement.btw.craft_crucible.desc=Випаліть невипалений тигель у печі для випалу
+
+achievement.btw.craft_planter=Коноплі без бур'янів?!
+achievement.btw.craft_planter.desc=Насипте пухкої землі у випалений горщик, щоб вирощувати рослини без бур'янів
+
+achievement.btw.craft_urn=Готові до зберігання
+achievement.btw.craft_urn.desc=Випаліть невипалену урну в печі для випалу
+
+achievement.btw.craft_soul_urn=По урнах!
+achievement.btw.craft_soul_urn.desc=Поставте урну під активовану лійку, щоб уловлювати відфільтровані душі
+
+achievement.btw.craft_water_wheel=Сила води
+achievement.btw.craft_water_wheel.desc=Отримайте водяне колесо
+
+achievement.btw.craft_dynamite=Із лазерним променем!
+achievement.btw.craft_dynamite.desc=Отримайте динаміт
+
+achievement.btw.redneck_fishing=Йі-ха!
+achievement.btw.redneck_fishing.desc=Киньте динаміт в озеро, щоб добути рибу
+
+achievement.btw.blew_up_with_blasting_oil=Рознесло вщент
+achievement.btw.blew_up_with_blasting_oil.desc=Підірвіться на вибуховій олії. Упс!
+
+#Automation Tab
+
+achievement.btw.craft_piston=Виштовхувач
+achievement.btw.craft_piston.desc=Отримайте поршень
+
+achievement.btw.make_packed_earth=Тверда земля в повітрі!
+achievement.btw.make_packed_earth.desc=Стисніть два блоки пухкої землі в блок ущільненої землі за допомогою поршня
+
+achievement.btw.use_piston_shovel=Гребіть під себе
+achievement.btw.use_piston_shovel.desc=Підберіть блок поршневою лопатою
+
+achievement.btw.craft_nether_plant=Воно... живе!
+achievement.btw.craft_nether_plant.desc=Створіть нове життя
+
+achievement.btw.fertilize_nether_plant=Поживні душі
+achievement.btw.fertilize_nether_plant.desc=Підживіть своє нове творіння урною душ
+
+achievement.btw.anger_pigmen_with_plants=Смердить, і їм це не до вподоби
+achievement.btw.anger_pigmen_with_plants.desc=Розлютіть зомбі-свинолюда, посадивши пекельний наріст або криваве дерево
+
+achievement.btw.cure_villager=Лікар для зомбі
+achievement.btw.cure_villager.desc=Поверніть душу зомбі-селянину
+
+achievement.btw.traded_with_butcher=Учень м'ясника
+achievement.btw.traded_with_butcher.desc=Поторгуйте з м'ясником
+
+achievement.btw.max_level_butcher=Майстер-м'ясник
+achievement.btw.max_level_butcher.desc=Підвищіть рівень м'ясника до максимального
+
+achievement.btw.traded_with_priest=Учень священника
+achievement.btw.traded_with_priest.desc=Поторгуйте зі священником
+
+achievement.btw.max_level_priest=Майстер-священник
+achievement.btw.max_level_priest.desc=Підвищіть рівень священника до максимального
+
+achievement.btw.traded_with_librarian=Учень бібліотекаря
+achievement.btw.traded_with_librarian.desc=Поторгуйте з бібліотекарем
+
+achievement.btw.max_level_librarian=Майстер-бібліотекар
+achievement.btw.max_level_librarian.desc=Підвищіть рівень бібліотекаря до максимального
+
+achievement.btw.make_companion_cube=Найкращі друзі назавжди
+achievement.btw.make_companion_cube.desc=Перетворіть вовка на куб-компаньйон
+
+achievement.btw.make_companion_slab=Компактніший друг
+achievement.btw.make_companion_slab.desc=Перетворіть друга на плиту
+
+achievement.btw.poke_companion=Друг, якому можна довірити меч
+achievement.btw.poke_companion.desc=Доручіть найкращому другові потримати ваш меч.
+
+achievement.btw.traded_with_blacksmith=Учень коваля
+achievement.btw.traded_with_blacksmith.desc=Поторгуйте з ковалем
+
+achievement.btw.max_level_blacksmith=Майстер-коваль
+achievement.btw.max_level_blacksmith.desc=Підвищіть рівень коваля до максимального
+
+achievement.btw.traded_with_farmer=Учень фермера
+achievement.btw.traded_with_farmer.desc=Поторгуйте з фермером
+
+achievement.btw.max_level_farmer=Майстер-фермер
+achievement.btw.max_level_farmer.desc=Підвищіть рівень фермера до максимального
+
+achievement.btw.toss_the_milk=Киньте молоко
+achievement.btw.toss_the_milk.desc=Киньте молоко
+
+achievement.btw.get_runed_skull=Моторошно страшний скелет
+achievement.btw.get_runed_skull.desc=Отримайте рунічний череп
+
+achievement.btw.get_infused_skull=Тепер із сяйними очима!
+achievement.btw.get_infused_skull.desc=Перетворіть рунічний череп на насичений череп
+
+achievement.btw.summon_wither=Грозовий Візер
+achievement.btw.summon_wither.desc=Прикличте Візера
+
+achievement.btw.killed_wither=Зів'яв остаточно
+achievement.btw.killed_wither.desc=Здолайте Візера
+
+achievement.btw.crafted_beacon=Маяк додому
+achievement.btw.crafted_beacon.desc=Отримайте маяк
+
+achievement.btw.find_dormant_soulforge=Тс-с-с, вона спить
+achievement.btw.find_dormant_soulforge.desc=Знайдіть приспану кузню душ
+
+achievement.btw.convert_soulforge=Пробудження кузні
+achievement.btw.convert_soulforge.desc=Пробудіть приспану кузню душ
+
+achievement.btw.convert_eyes_of_ender=Всевидяче око
+achievement.btw.convert_eyes_of_ender.desc=Обміняйте перлини Енду на очі Енду
+
+achievement.btw.enter_end=Це кінець?
+achievement.btw.enter_end.desc=Увійдіть до Енду
+
+#End Game Tab
+
+achievement.btw.killed_dragon=Звільніть Енд
+achievement.btw.killed_dragon.desc=Здолайте дракона Енду
+
+achievement.btw.craft_steel=Міцніше за діаманти
+achievement.btw.craft_steel.desc=Отримайте злиток сталі душ
+
+achievement.btw.craft_steel_combo_tool=Вдосконалені знаряддя!
+achievement.btw.craft_steel_combo_tool.desc=Отримайте кирколопату або бойову сокиру, щоб заощадити місце в інвентарі
+
+achievement.btw.equip_steel_armor=Укрийте мене душами
+achievement.btw.equip_steel_armor.desc=Одягніть частину пластинчастої броні
+
+achievement.btw.craft_infernal_enchanter=Темні ритуали
+achievement.btw.craft_infernal_enchanter.desc=Отримайте пекельний стіл зачарувань
+
+achievement.btw.use_infernal_enchanter=Учень сувоїв
+achievement.btw.use_infernal_enchanter.desc=Скористайтеся чарівним сувоєм біля пекельного столу зачарувань
+
+achievement.btw.max_infernal_enchant=Майстер сувоїв
+achievement.btw.max_infernal_enchant.desc=Зачаруйте предмет до максимальної сили за допомогою пекельного столу зачарувань
+
+achievement.btw.max_steel_beacon=Фінал гри
+achievement.btw.max_steel_beacon.desc=Збудуйте сталевий маяк четвертого рівня
+
+achievement.btw.steel_beacon_respawn_across_dimensions=Через другий вимір
+achievement.btw.steel_beacon_respawn_across_dimensions.desc=Відродіться біля сталевого маяка в іншому вимірі, ніж той, у якому ви загинули
+
+achievement.btw.get_bootsies=Краще за шкарпетки
+achievement.btw.get_bootsies.desc=Отримайте пару вовняних чобітків
+
+achievement.btw.eatOysters=Пікантна закуска
+achievement.btw.eatOysters.name=З'їжте кілька устриць кріпера
+# Whatever it is, the taste is explosive / Better than Caviar
+
+achievement.btw.cleanFarmer=Тільки не впустіть!
+achievement.btw.cleanFarmer.desc=Продайте мило брудному фермерові, щоб він вимився
+
+achievement.btw.milkBucket=Відро молока%
+achievement.btw.milkBucket.desc=Випийте відро молока
+
+achievement.btw.eatMysteryMeat=Зелений сойлент
+achievement.btw.eatMysteryMeat.desc=Розкажи всім. Послухай мене, Гетчере! Ти мусиш їм розказати!
+
+
+# Extras Tab
+
+achievement.btw.possess_entity=Душі просто хочуть додому
+achievement.btw.possess_entity.desc=Вселіть душу проклятих у тварину (чи селянина, ми не засуджуємо)
+
+achievement.btw.possess_entity_with_death=Зміна носія
+achievement.btw.possess_entity_with_death.desc=Убийте одержиму тварину, щоб її душа знайшла нового носія
+
+achievement.btw.possess_chicken=Зачекайте...
+achievement.btw.possess_chicken.desc=Зробіть курку одержимою
+
+achievement.btw.possessed_chicken_explodes=БАБАХ!
+achievement.btw.possessed_chicken_explodes.desc=Підірвіть курку, розкидавши аж надто багато пір'я
+
+achievement.btw.possess_cow=У цього молока дивний смак...
+achievement.btw.possess_cow.desc=Зробіть корову одержимою
+
+achievement.btw.cow_mutant_birth=Лавкрафт пишався б
+achievement.btw.cow_mutant_birth.desc=Допоможіть одержимій корові народити мутанта
+
+achievement.btw.possess_wolf=З його головою все гаразд?
+achievement.btw.possess_wolf.desc=Зробіть вовка одержимим
+
+achievement.btw.possess_squid_with_wolf=Тепер ви мислите душами
+achievement.btw.possess_squid_with_wolf.desc=Зробіть спрута одержимим за допомогою вовка... Сподіваємося, це було навмисно!
+
+achievement.btw.squid_transforms_into_ghast=Ці вже не такі щасливі
+achievement.btw.squid_transforms_into_ghast.desc=Перетворіть спрута на ґаста, зробивши його одержимим
+
+achievement.btw.possess_sheep=Легше за повітря
+achievement.btw.possess_sheep.desc=Зробіть вівцю одержимою
+
+achievement.btw.shear_possessed_sheep_with_block_dispenser=Механічне диво стрижки
+achievement.btw.shear_possessed_sheep_with_block_dispenser.desc=Пострижіть одержиму вівцю роздавачем блоків, поки вона літає
+
+achievement.btw.lead_possessed_sheep=Людина-кулька
+achievement.btw.lead_possessed_sheep.desc=Ведіть летючу вівцю на повідці
+
+achievement.btw.sheep_dive_bomb=Природа зцілюється
+achievement.btw.sheep_dive_bomb.desc=Станьте свідком того, як вівця передає душу, що нею заволоділа
+
+achievement.btw.possess_pig=Розлючене рохкання
+achievement.btw.possess_pig.desc=Зробіть свиню одержимою
+
+achievement.btw.possess_horse=На клейову фабрику
+achievement.btw.possess_horse.desc=Зробіть коня одержимим
+
+achievement.btw.possess_villager=Оце чаклунство!
+achievement.btw.possess_villager.desc=Зробіть селянина одержимим
+
+
+
+# Legacy aliases
+tile.fcBlockSmoothstoneStairs.name=Кам'яні сходи
+tile.fcBlockCobblestoneLoose.name=Нескріплений кругляк
+tile.fcBlockCobblestoneLooseSlab.name=Плита з нескріпленого кругляку
+selectWorld.gameMode.creative=Творчий
